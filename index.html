@@ -15,6 +15,13 @@
 .cloud-panel{padding-top:18px;padding-bottom:18px}.cloud-panel h2{margin-bottom:8px}.cloud-status{color:var(--muted);font-size:14px;overflow-wrap:anywhere}.cloud-status[data-kind=ok]{color:var(--success)}.cloud-status[data-kind=warn]{color:#efd0a0}.cloud-panel details{margin-top:13px;border-top:1px solid #6d573c;padding-top:10px}.cloud-panel summary{cursor:pointer;color:var(--accent);font-size:14px}.cloud-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}.cloud-panel input[type=url],.cloud-panel input[type=email],.cloud-panel input[type=password]{width:100%;min-width:0;border:1px solid #786045;background:#1b1511;color:var(--ink);border-radius:3px;padding:10px 12px}.cloud-panel .actions{margin-top:10px}.cloud-conflict{margin-top:12px;border:1px solid #b98e58;background:#41291f;padding:12px}.cloud-account{margin-top:8px;color:var(--accent);overflow-wrap:anywhere}.check-field .checkbox-card{margin-bottom:0}.formgrid{grid-template-columns:minmax(0,1.25fr) 100px minmax(140px,.8fr) minmax(0,1.1fr)}.head,.product{grid-template-columns:60px minmax(0,1fr) 85px 85px 100px}.tier-title strong{min-width:0}.tier-title .range{white-space:nowrap}.completion{padding:7px 8px}
 @media(max-width:640px){.cloud-fields{grid-template-columns:1fr}.formgrid{grid-template-columns:minmax(0,1fr) 90px}.check-field,.photo-field{grid-column:1/-1}.head,.product{grid-template-columns:25px minmax(0,1fr) 45px 43px 58px;gap:5px;padding:9px 7px}.thumb{width:37px;height:42px}.item{gap:5px}.completion{padding:5px 3px;font-size:10px;min-height:28px}.score{font-size:17px}.score small{font-size:9px}.row-actions button{padding:5px 6px}.tier-title{gap:6px;flex-wrap:wrap}.tier-title strong{flex:1;min-width:120px}.tier-title .range{font-size:10px}.tier-count{font-size:10px}.head{font-size:9px}}
 @media print{.head,.product{grid-template-columns:45px 1fr 85px 75px}.completion{color:#333!important;border-color:#aaa!important;background:white!important}}
+
+/* Свиток оценки */
+.rating-scroll{margin-top:19px;border:1px solid #92754a;box-shadow:inset 0 0 0 3px #201711;background:linear-gradient(115deg,#38291f,#241b16);}
+.rating-scroll summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:13px 15px;color:var(--accent);font-size:17px;font-weight:bold;}
+.rating-scroll summary::-webkit-details-marker{display:none}.rating-scroll summary::after{content:'＋';margin-left:auto;color:var(--accent-2)}.rating-scroll[open] summary::after{content:'−'}.rating-scroll summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}.scroll-mark{font-size:24px;color:var(--accent-2);line-height:1}.scroll-subtitle{display:block;font:11px/1.5 system-ui,sans-serif;color:var(--muted);font-weight:normal;margin-top:3px}
+.rating-scroll-body{padding:0 16px 16px}.scroll-rule{height:1px;background:linear-gradient(90deg,transparent,#a18452,transparent);margin:0 0 13px}.criteria-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px;margin-top:12px}.criterion{padding:9px 10px 8px;border:1px solid #614b35;background:#211913;min-width:0}.criterion:last-child{grid-column:1/-1}.criterion-head{display:flex;align-items:center;gap:7px}.criterion-toggle{display:flex;align-items:center;gap:7px;margin:0;cursor:pointer;min-width:0;flex:1}.criterion-toggle input{width:16px;height:16px;flex:none;accent-color:#c3a26b;margin:0}.criterion-label{min-width:0;overflow-wrap:anywhere;font-size:14px}.criterion-weight{color:#c1a77b;font:11px system-ui,sans-serif;white-space:nowrap}.criterion-score{font:bold 20px Georgia,serif;color:#e6c78e;min-width:34px;text-align:right;font-variant-numeric:tabular-nums}.criterion input[type=range]{width:100%;margin:12px 0 4px;accent-color:#c5a36d;cursor:pointer;min-width:0}.criterion input[type=range]:disabled{cursor:default}.criterion.off{opacity:.64}.criterion-desc{font:11px/1.4 system-ui,sans-serif;color:var(--muted);margin:5px 0 0}.scroll-result{margin-top:15px;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px;padding:14px;border:1px solid #957749;background:radial-gradient(ellipse at top left,#44311e,#211813 80%)}.scroll-result-caption{font-size:10px;text-transform:uppercase;letter-spacing:.14em;color:#bda16e}.scroll-result-score{color:var(--accent);font-size:32px;line-height:1.15;font-variant-numeric:tabular-nums}.scroll-result-score small{font-size:13px;color:var(--muted)}.scroll-tier{display:flex;align-items:center;gap:8px;margin-top:8px;color:var(--calc-tier,var(--accent));font-weight:bold;font-size:14px}.scroll-tier-shield{display:grid;place-items:center;flex:none;background:var(--calc-tier,var(--accent));color:#251b11;width:26px;height:30px;padding-bottom:3px;clip-path:polygon(0 0,100% 0,100% 68%,50% 100%,0 68%)}.scroll-actions{display:flex;flex-direction:column;gap:7px;align-items:stretch}.scroll-actions button{white-space:normal}.scroll-applied{margin-top:9px;color:var(--success);font-size:13px;min-height:1em}.scroll-footnote{margin-top:9px}
+@media(max-width:640px){.rating-scroll summary{padding:11px 10px;font-size:16px}.rating-scroll-body{padding:0 10px 12px}.criteria-grid{grid-template-columns:1fr;gap:8px}.scroll-result{grid-template-columns:1fr;padding:11px}.scroll-actions{flex-direction:row;flex-wrap:wrap}.scroll-actions button{flex:1}.criterion-label{font-size:13px}}
 </style>
 </head>
 <body>
@@ -28,7 +35,7 @@
         </div>
         <div class="author-tag"><span class="author-label">Хранитель летописи</span><strong>Andrey Era</strong></div>
       </div>
-    <div class="hud-strip"><span>❦ <b>Книга приключений</b></span><span class="hud-status">✦ Личная коллекция</span><span>Издание V · Облачная летопись</span></div>
+    <div class="hud-strip"><span>❦ <b>Книга приключений</b></span><span class="hud-status">✦ Личная коллекция</span><span>Издание VI · Свиток оценки</span></div>
     </header>
 
 
@@ -65,6 +72,27 @@
             <input id="photo" type="file" accept="image/jpeg,image/png,image/webp,image/gif,image/avif,image/bmp">
           </div>
         </div>
+        <details class="rating-scroll" id="ratingScroll">
+          <summary><span class="scroll-mark" aria-hidden="true">❦</span><span>Свиток оценки игрища<span class="scroll-subtitle">Рассчитать оценку по семи критериям</span></span></summary>
+          <div class="rating-scroll-body">
+            <div class="scroll-rule"></div>
+            <p class="hint">Оцени каждый критерий от 1 до 10. Если критерий неприменим, сними галочку: его вес будет распределён между остальными пропорционально.</p>
+            <div class="criteria-grid" id="criteriaGrid"></div>
+            <div class="scroll-result">
+              <div aria-live="polite" aria-atomic="true">
+                <div class="scroll-result-caption">Итоговый вердикт</div>
+                <div class="scroll-result-score"><span id="calcScore">8,0</span><small> / 10</small></div>
+                <div class="scroll-tier" id="calcTier"><span class="scroll-tier-shield" id="calcLetter">A</span><span id="calcTierName">Сказочные потехи</span></div>
+              </div>
+              <div class="scroll-actions">
+                <button class="primary" id="calcApply" type="button">Применить оценку</button>
+                <button id="calcReset" type="button">Сбросить свиток</button>
+              </div>
+            </div>
+            <p id="calcApplied" class="scroll-applied" role="status" aria-live="polite"></p>
+            <p class="hint scroll-footnote">Свиток — вспомогательный инструмент. После применения можно изменить итоговую оценку вручную. В летописи и облаке сохраняется итоговый балл, а не отдельные оценки критериев.</p>
+          </div>
+        </details>
         <div class="preview" id="preview" hidden>
           <button type="button" class="image-trigger" id="previewOpen" aria-label="Открыть изображение"><img id="previewImg" alt="Предпросмотр"></button>
           <button type="button" id="removePhoto">Убрать изображение</button>
@@ -141,6 +169,62 @@
     let photoToken = 0;
     let db = null, saving = false, ready = false;
 
+    const ratingCriteria = [
+      {name:'Геймплей',weight:25,desc:'Механики, управление, разнообразие, увлекательность'},
+      {name:'Сюжет и повествование',weight:15,desc:'История, персонажи, диалоги, концовка'},
+      {name:'Атмосфера и игровой мир',weight:15,desc:'Погружение, проработка мира, окружение'},
+      {name:'Визуальный стиль',weight:10,desc:'Графика, художественное оформление, анимации'},
+      {name:'Музыка и звук',weight:10,desc:'Саундтрек, озвучка, звуковое сопровождение'},
+      {name:'Техническое исполнение',weight:5,desc:'Оптимизация, баги, стабильность'},
+      {name:'Личные впечатления',weight:20,desc:'Эмоции, послевкусие, желание вернуться'}
+    ];
+    const calcRows = [];
+    function calcRating(){
+      let sum=0,weight=0;
+      for(const row of calcRows){
+        if(row.toggle.checked){sum+=row.spec.weight*Number(row.range.value);weight+=row.spec.weight;}
+      }
+      return weight?Math.round(sum/weight*10)/10:null;
+    }
+    function updateCalc(){
+      const locked=!ready||saving;
+      for(const row of calcRows){
+        row.toggle.disabled=locked;row.range.disabled=locked||!row.toggle.checked;
+        row.box.classList.toggle('off',!row.toggle.checked);
+        row.value.textContent=row.toggle.checked?Number(row.range.value).toLocaleString('ru-RU'):'—';
+      }
+      const score=calcRating(),tier=score===null?null:tiers.find(t=>score>=t.min);
+      $('calcScore').textContent=score===null?'—':score.toFixed(1).replace('.',',');
+      $('calcTier').hidden=!tier;
+      if(tier){$('calcTier').style.setProperty('--calc-tier',tier.color);$('calcLetter').textContent=tier.id;$('calcTierName').textContent=tier.label;}
+      $('calcApply').disabled=locked||score===null;$('calcReset').disabled=locked;
+    }
+    function resetCalc(){
+      for(const row of calcRows){row.toggle.checked=true;row.range.value='8';}
+      $('calcApplied').textContent='';updateCalc();
+    }
+    function initCalc(){
+      for(const [i,spec] of ratingCriteria.entries()){
+        const box=el('div','criterion'),head=el('div','criterion-head'),label=el('label','criterion-toggle');
+        const toggle=el('input');toggle.type='checkbox';toggle.checked=true;toggle.defaultChecked=true;
+        toggle.setAttribute('aria-label','Учитывать критерий: '+spec.name);
+        label.append(toggle,el('span','criterion-label',spec.name),el('span','criterion-weight',spec.weight+'%'));
+        const value=el('span','criterion-score','8');head.append(label,value);
+        const range=el('input');range.type='range';range.min='1';range.max='10';range.step='0.5';range.defaultValue='8';range.value='8';range.id='criterion-'+i;
+        range.setAttribute('aria-label','Оценка: '+spec.name);range.setAttribute('aria-describedby','criterion-desc-'+i);
+        const desc=el('p','criterion-desc',spec.desc);desc.id='criterion-desc-'+i;
+        box.append(head,range,desc);$('criteriaGrid').append(box);calcRows.push({spec,box,toggle,range,value});
+        const changed=()=>{$('calcApplied').textContent='';updateCalc();};toggle.onchange=changed;range.oninput=changed;
+      }
+      $('calcApply').onclick=()=>{
+        const score=calcRating();if(score===null||saving||!ready)return;
+        $('rating').value=score.toFixed(1);$('calcApplied').textContent='Оценка '+score.toFixed(1).replace('.',',')+' перенесена в запись. Сохрани игрище, чтобы добавить её в летопись.';
+      };
+      $('calcReset').onclick=resetCalc;
+      $('rating').addEventListener('input',()=>{$('calcApplied').textContent='';});
+      updateCalc();
+    }
+
     function status(msg, error = false){
       $('status').textContent = msg;
       $('status').classList.toggle('error', error);
@@ -199,6 +283,7 @@
       $('name').disabled=!ready||saving;
       $('rating').disabled=!ready||saving;
       $('completed').disabled=!ready||saving;
+      updateCalc();
       document.querySelectorAll('.row-actions button').forEach(b=>b.disabled=!ready||saving);
     }
     async function init(){
@@ -328,6 +413,8 @@
       editing = null;
       pendingImage = '';
       $('gameForm').reset();
+      resetCalc();
+      $('ratingScroll').open=false;
       $('formTitle').textContent = 'Добавить игрище';
       $('submit').textContent = '+ Добавить в тир-лист';
       $('submit').disabled = false;
@@ -490,6 +577,7 @@
 
     $('print').onclick = () => window.print();
 
+    initCalc();
     init().then(()=>Cloud.init());
   </script>
 </body>
