@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Летопись пройденных игрищ — тир-лист</title>
+  <style>
+:root{color-scheme:dark;--bg:#181310;--ink:#f2e7d0;--muted:#c0ae94;--line:#6d573c;--accent:#e0c58a;--accent-2:#bfa16b;--success:#b9d1a2;--danger:#e6a19a;--corner:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2096%2096%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23b89b60%22%20stroke-width%3D%221.25%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%2083V3h80M10%2065V10h55M17%2053V17h36M3%2083l7-12%207%2012M83%203l-12%207%2012%207%22%2F%3E%3Cpath%20d%3D%22M13%2044C34%2044%2049%2022%2032%2014%2017%207%207%2026%2019%2034c8%205%2015-3%2010-9M44%2013C44%2034%2022%2049%2014%2032%207%2017%2026%207%2034%2019c5%208-3%2015-9%2010M13%2066c11-15%2024-17%2033-11-6%2010-17%2015-28%2011M66%2013c-15%2011-17%2024-11%2033%2010-6%2015-17%2011-28%22%2F%3E%3Cpath%20d%3D%22M36%2036l10-4%204-10%204%2010%2010%204-10%204-4%2010-4-10zM23%2023l4-7%204%207-4%207z%22%2F%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%223%22%20fill%3D%22%23b89b60%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");--pattern:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22100%22%20height%3D%22100%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23bc9b63%22%20stroke-opacity%3D%22.12%22%20stroke-width%3D%22.8%22%3E%3Cpath%20d%3D%22M50%200Q50%2027%20100%2050Q50%2073%2050%20100Q50%2073%200%2050Q50%2027%2050%200Z%20M50%2015Q30%2035%2050%2050Q70%2035%2050%2015Z%20M50%2085Q30%2065%2050%2050Q70%2065%2050%2085Z%20M15%2050Q35%2030%2050%2050Q35%2070%2015%2050Z%20M85%2050Q65%2030%2050%2050Q65%2070%2085%2050Z%22%2F%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%225%22%2F%3E%3Cpath%20d%3D%22M0%200l13%200L0%2013M100%200H87l13%2013M0%20100V87l13%2013M100%20100H87l13-13%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E")}
+*{box-sizing:border-box}html,body{min-height:100%}body{margin:0;color:var(--ink);font:15px/1.5 Georgia,"Times New Roman",serif;background:radial-gradient(ellipse at 50% 0%,#4a3226 0%,#211914 45%,#120f0d 90%);overflow-x:hidden}body::before{content:"";position:fixed;inset:0;pointer-events:none;background-image:var(--pattern);opacity:.55}main{max-width:1080px;margin:auto;padding:36px 22px 54px;position:relative}p{margin:0}h1,h2{font-weight:normal;color:var(--accent)}h1{font-size:clamp(29px,4.7vw,49px);line-height:1.13;letter-spacing:-.025em;margin:12px 0 14px;text-shadow:0 2px 3px #100a07}h2{font-size:24px;margin:0 0 16px}header,.panel,.table{position:relative;background:linear-gradient(110deg,#3b211e,#291e19 48%,#32241a);border:1px solid #aa8b52;box-shadow:0 0 0 4px #18120e,0 0 0 5px #6d573c,0 12px 35px #0007}header{padding:27px 32px 0;text-align:center;background-image:var(--pattern),radial-gradient(ellipse at 50% 30%,#50332a,#2c1a17 85%);overflow:hidden}header::before,header::after,.panel::before,.panel::after{content:"";position:absolute;width:82px;height:82px;background:var(--corner) center/contain no-repeat;pointer-events:none;z-index:0}header::before,.panel::before{top:5px;left:5px}header::after,.panel::after{top:5px;right:5px;transform:scaleX(-1)}header>* , .panel>*{position:relative;z-index:1}.eyebrow{display:flex;align-items:center;justify-content:center;gap:12px;color:var(--accent);font-size:11px;letter-spacing:.2em;text-transform:uppercase}.signal{width:7px;height:7px;transform:rotate(45deg);background:var(--accent-2)}.title-row{display:flex;flex-direction:column;align-items:center;gap:16px}.subtitle{color:#d1bda1;max-width:680px;margin:auto;font-size:15px}.author-tag{display:flex;align-items:center;gap:10px;padding:8px 18px;border-block:1px solid #85683f;color:#ddc6a2}.author-label{font-size:11px;letter-spacing:.11em;text-transform:uppercase}.author-tag strong{font-size:21px;color:var(--accent);font-style:italic;font-weight:normal}.author-tag::before,.author-tag::after{content:"❦";color:var(--accent-2);font-size:20px}.hud-strip{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:23px -32px 0;padding:10px 26px;background:#1f1712;border-top:1px solid #84683f;color:#bbab8c;font-size:11px;letter-spacing:.06em}.hud-strip b,.hud-status{color:var(--accent)}.panel{margin-top:24px;padding:22px 28px;background-image:linear-gradient(110deg,#32251d,#271f19)}.panel::before,.panel::after{width:43px;height:43px;opacity:.8}.section-code{font-size:10px;letter-spacing:.17em;text-transform:uppercase;color:#bda16e;margin-bottom:5px}.formgrid{display:grid;grid-template-columns:1.25fr 110px 170px 1.1fr;gap:14px;align-items:end}label{display:block;color:#e5d6bd;font-weight:bold;font-size:13px;margin-bottom:6px}input,button{font:inherit}input[type=text],input[type=number],input[type=search],input[type=file]{width:100%;min-width:0;border:1px solid #786045;border-radius:3px;background:#1b1511;color:var(--ink);padding:10px 12px;box-shadow:inset 0 1px 5px #0005}input[type=file]{font-size:12px;padding:8px}input::placeholder{color:#a18e76}input:focus,button:focus-visible{outline:2px solid #e1bf78;outline-offset:3px}.actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px;align-items:center}button{border:1px solid #92754a;border-radius:3px;padding:9px 13px;background:linear-gradient(#413024,#2b2119);color:#e5d1a7;font-weight:bold;font-size:13px;cursor:pointer;box-shadow:inset 0 0 0 2px #231913;transition:background .15s}button:hover{background:#57402b;color:#fff0d4}button.primary{background:linear-gradient(#8d3e31,#57251f);border:1px solid #c1a06a;color:#fff0cf;padding:11px 20px;box-shadow:inset 0 0 0 2px #57251f,0 3px 6px #0005}button.primary:hover{background:#9e493b}button:disabled{opacity:.55;cursor:wait}.hint{font:12px/1.5 system-ui,sans-serif;color:var(--muted)}.preview{display:flex;align-items:center;gap:12px;margin-top:12px}.preview img{width:64px;height:64px;object-fit:contain;background:#1c1611;border:1px solid var(--line);border-radius:3px}.checkbox-card{display:flex;align-items:center;gap:10px;min-height:42px;padding:10px 12px;border:1px solid #786045;border-radius:3px;background:#1b1511;color:var(--ink);box-shadow:inset 0 1px 5px #0005;font:13px/1.4 system-ui,sans-serif}.checkbox-card input{width:18px;height:18px;accent-color:#bfa16b;cursor:pointer;flex:none}.checkbox-card span{display:block}.completion{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:7px 12px;border:1px solid #7f6848;border-radius:999px;background:#201812;color:#e8d8ba;font:12px/1.25 system-ui,sans-serif;text-align:center}.completion.yes{background:#25301f;border-color:#8da06d;color:#d7ebb7}.completion.no{background:#331f1e;border-color:#9e6f6a;color:#f0cbc6}.status{font-size:13px;margin-top:10px;color:var(--success)}.status.error{color:var(--danger)}.toolbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:30px 0 13px}.toolbar h2{flex:1;min-width:160px;margin:0}.section-index{font-size:17px;color:#bda16e}.toolbar input{max-width:260px}.count{font-size:12px;color:var(--muted)}.table{overflow:hidden;background:#241c16}.head,.product{display:grid;grid-template-columns:60px minmax(0,1fr) 100px 118px 100px;gap:12px;align-items:center;padding:12px 16px}.head{background:#3e2e21;color:#e6cea0;text-transform:uppercase;letter-spacing:.08em;font-size:11px;font-weight:bold}.tier{border-top:1px solid #6d573c}.tier-title{display:flex;align-items:center;gap:12px;padding:10px 16px;background-image:var(--pattern),var(--tierbg);border-left:3px solid var(--tier);border-bottom:1px solid #80694b}.letter{display:grid;place-items:center;flex:none;width:39px;height:43px;background:var(--tier);color:#251b11;font-size:25px;font-weight:bold;clip-path:polygon(0 0,100% 0,100% 68%,50% 100%,0 68%);padding-bottom:4px;text-shadow:0 1px #fff3}.tier-title strong{color:var(--tier);font-size:17px;letter-spacing:.02em}.tier-title .range,.tier-count{color:#e0d0b4;font-size:12px}.tier-count{margin-left:auto;white-space:nowrap}.empty{padding:10px 19px;color:#b5a189;font-size:13px;font-style:italic;background:#211913}.product{min-height:85px;background:#291f17;border-top:1px solid #493726}.product:hover{background:#34271e}.rank{color:#c6a878;font-size:14px;font-variant-numeric:tabular-nums}.item{display:flex;align-items:center;gap:13px;min-width:0}.thumb{width:65px;height:65px;flex:none;background:#1a140f;object-fit:contain;border:1px solid #8a7049;border-radius:3px}.placeholder{display:grid;place-items:center;color:#c1a16c;font-size:26px}.name{font-weight:bold;overflow-wrap:anywhere;min-width:0;color:var(--ink)}.score{font-weight:bold;font-size:25px;color:var(--tier);font-variant-numeric:tabular-nums}.score small{font-size:12px;color:var(--muted);font-weight:normal}.row-actions{display:flex;justify-content:flex-end;gap:6px}.row-actions button{padding:7px 10px;font-size:16px;line-height:1}.row-actions button.delete{color:var(--danger)}.footer{margin-top:24px;padding-top:14px;border-top:1px solid #7d6441;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.footer .actions{margin:0}.footer-note{display:flex;flex-direction:column;gap:4px}.author-foot{color:#c7ac85;font-size:13px}.author-foot strong{color:var(--accent);font-style:italic}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}[hidden]{display:none!important}
+.image-trigger{position:relative;display:inline-flex;flex:none;padding:0;border:0;background:transparent;cursor:zoom-in;line-height:0;box-shadow:none}.image-trigger:hover{background:transparent;outline:1px solid var(--accent)}.image-trigger::after{content:'↗';position:absolute;bottom:0;right:0;padding:2px 4px;background:#21160ee8;color:var(--accent);font:12px/1.1 Georgia,serif}#imageViewer{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#17110d;color:var(--ink);overflow:hidden}#imageViewer[open]{display:flex;flex-direction:column}#imageViewer::backdrop{background:#000d}.viewer-bar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:12px 18px;border-bottom:1px solid #92754a;background:#34251d;flex:none}.viewer-info{flex:1;min-width:120px;overflow-wrap:anywhere}.viewer-info strong{display:block;color:var(--accent)}.viewer-info small{color:var(--muted);font-family:system-ui,sans-serif}.viewer-stage{flex:1;min-height:0;min-width:0;overflow:auto;display:flex;background:#120f0d;overscroll-behavior:contain}.viewer-stage img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;margin:auto;cursor:zoom-in}.viewer-stage.actual img{max-width:none;max-height:none;object-fit:initial;flex:none;cursor:zoom-out}.viewer-bottom{padding:8px 18px;color:var(--muted);font:12px/1.5 Georgia,serif;border-top:1px solid #6d573c}
+@media(max-width:640px){main{padding:18px 12px 40px}header{padding:24px 13px 0}header::before,header::after{width:49px;height:49px}.eyebrow{font-size:9px;letter-spacing:.1em;gap:6px}.subtitle{font-size:13px}.hud-strip{margin:18px -13px 0;padding:8px 12px;font-size:10px;gap:6px}.panel{padding:15px}.formgrid{grid-template-columns:minmax(0,1fr) 90px}.photo-field{grid-column:1/-1}.head,.product{grid-template-columns:27px minmax(0,1fr) 55px 69px;gap:7px;padding:10px 9px}.thumb{width:44px;height:44px}.item{gap:7px}.score{font-size:20px}.score small{font-size:10px}.row-actions{gap:3px}.row-actions button{padding:6px 7px}.head{font-size:9px;letter-spacing:0}.tier-title{padding:8px 10px;gap:8px}.tier-title strong{font-size:14px}.tier-title .range,.tier-count{font-size:11px}.letter{width:32px;height:36px;font-size:22px}.toolbar input{max-width:100%;flex:1}.name{font-size:13px}.product{min-height:65px}.viewer-bar{padding:8px;gap:5px}.viewer-bar button{padding:8px;font-size:12px}.viewer-info{flex-basis:100%}.viewer-bottom{padding:8px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+@media print{body{background:white;color:black}body::before,header::before,header::after{display:none}main{max-width:none;padding:0}header{background:white;border:0;box-shadow:none;padding:0 0 12px}.panel,.footer,.toolbar input,.row-actions,.status,.hud-strip,.eyebrow,.section-index,.image-trigger::after,#imageViewer{display:none!important}.author-tag{border:0}.head,.product{grid-template-columns:45px 1fr 85px}.head span:last-child{display:none}.table{break-inside:auto;background:white;box-shadow:none;border-color:#aaa}.product{break-inside:avoid;background:white}.tier-title{background:#eee!important;border-left-color:#777;print-color-adjust:exact;-webkit-print-color-adjust:exact}.letter{clip-path:none}.head{background:#eee;color:#222}h1,h2,.author-label,.author-tag strong,.subtitle,.name,.score,.tier-title strong,.rank,.count,.tier-title .range,.tier-count,.score small,.empty{color:#333!important;text-shadow:none}.empty{background:white}}
+
+.cloud-panel{padding-top:18px;padding-bottom:18px}.cloud-panel h2{margin-bottom:8px}.cloud-status{color:var(--muted);font-size:14px;overflow-wrap:anywhere}.cloud-status[data-kind=ok]{color:var(--success)}.cloud-status[data-kind=warn]{color:#efd0a0}.cloud-panel details{margin-top:13px;border-top:1px solid #6d573c;padding-top:10px}.cloud-panel summary{cursor:pointer;color:var(--accent);font-size:14px}.cloud-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}.cloud-panel input[type=url],.cloud-panel input[type=email],.cloud-panel input[type=password]{width:100%;min-width:0;border:1px solid #786045;background:#1b1511;color:var(--ink);border-radius:3px;padding:10px 12px}.cloud-panel .actions{margin-top:10px}.cloud-conflict{margin-top:12px;border:1px solid #b98e58;background:#41291f;padding:12px}.cloud-account{margin-top:8px;color:var(--accent);overflow-wrap:anywhere}.check-field .checkbox-card{margin-bottom:0}.formgrid{grid-template-columns:minmax(0,1.25fr) 100px minmax(140px,.8fr) minmax(0,1.1fr)}.head,.product{grid-template-columns:60px minmax(0,1fr) 85px 85px 100px}.tier-title strong{min-width:0}.tier-title .range{white-space:nowrap}.completion{padding:7px 8px}
+@media(max-width:640px){.cloud-fields{grid-template-columns:1fr}.formgrid{grid-template-columns:minmax(0,1fr) 90px}.check-field,.photo-field{grid-column:1/-1}.head,.product{grid-template-columns:25px minmax(0,1fr) 45px 43px 58px;gap:5px;padding:9px 7px}.thumb{width:37px;height:42px}.item{gap:5px}.completion{padding:5px 3px;font-size:10px;min-height:28px}.score{font-size:17px}.score small{font-size:9px}.row-actions button{padding:5px 6px}.tier-title{gap:6px;flex-wrap:wrap}.tier-title strong{flex:1;min-width:120px}.tier-title .range{font-size:10px}.tier-count{font-size:10px}.head{font-size:9px}}
+@media print{.head,.product{grid-template-columns:45px 1fr 85px 75px}.completion{color:#333!important;border-color:#aaa!important;background:white!important}}
+</style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="eyebrow"><span class="signal"></span> Личная летопись приключений <span class="signal"></span></div>
+      <div class="title-row">
+        <div>
+          <h1>Летопись пройденных игрищ</h1>
+          <p class="subtitle">Добавляйте пройденные игрища, ставьте им оценку по шкале от 0 до 10 и формируйте личный тир-лист — от легендарных развлечений до самого чародейского кощунства.</p>
+        </div>
+        <div class="author-tag"><span class="author-label">Хранитель летописи</span><strong>Andrey Era</strong></div>
+      </div>
+    <div class="hud-strip"><span>❦ <b>Книга приключений</b></span><span class="hud-status">✦ Личная коллекция</span><span>Издание V · Облачная летопись</span></div>
+    </header>
+
+
+    <section class="panel cloud-panel" aria-label="Облачная летопись">
+      <div class="section-code">✦ Связь между мирами</div><h2>Облачная летопись</h2>
+      <p class="cloud-status" id="cloudStatus" role="status" aria-live="polite">Загрузка локальной копии…</p>
+      <div id="cloudAccount" hidden><p class="cloud-account">Хранитель: <span id="cloudEmailView"></span></p><div class="actions"><button id="cloudSync" type="button">↻ Синхронизировать</button><button id="cloudLogout" type="button">Выйти</button></div></div>
+      <div id="cloudConflict" class="cloud-conflict" hidden><p>Копии отличаются. Перед выбором рекомендуется экспортировать локальный список. Объединение записей автоматически не выполняется.</p><div class="actions"><button id="cloudUseLocal" type="button">Сохранить локальную в облако</button><button id="cloudUseRemote" type="button">Загрузить облачную</button></div></div>
+      <div id="cloudLogin" hidden><form id="cloudLoginForm"><div class="cloud-fields"><div><label for="cloudEmail">Email</label><input id="cloudEmail" type="email" autocomplete="username" required></div><div><label for="cloudPassword">Пароль</label><input id="cloudPassword" type="password" autocomplete="current-password" required></div></div><div class="actions"><button id="cloudLoginBtn" type="submit">Войти в летопись</button></div></form></div>
+      <details id="cloudSettings"><summary>Настройка подключения Supabase</summary><form id="cloudSettingsForm"><div class="cloud-fields"><div><label for="cloudUrl">Project URL</label><input id="cloudUrl" type="url" placeholder="https://xxxx.supabase.co" required></div><div><label for="cloudKey">Publishable / anon key</label><input id="cloudKey" type="text" placeholder="sb_publishable_…" autocomplete="off" required></div></div><div class="actions"><button id="cloudSettingsSave" type="submit">Сохранить подключение</button><span class="hint">Только публичный ключ. Никогда не вводите service_role или secret key.</span></div></form></details>
+    </section>
+
+    <section class="panel" id="editor">
+      <div class="section-code">Глава I · Новая запись</div><h2 id="formTitle">Добавить игрище</h2>
+      <form id="gameForm">
+        <div class="formgrid">
+          <div>
+            <label for="name">Название игрища</label>
+            <input id="name" type="text" placeholder="Например, The Witcher 3" maxlength="200" required>
+          </div>
+          <div>
+            <label for="rating">Оценка / 10</label>
+            <input id="rating" type="number" placeholder="9,5" min="0" max="10" step="0.1" required>
+          </div>
+          <div class="check-field">
+            <label for="completed">Пройдено на 100%</label>
+            <label class="checkbox-card">
+              <input id="completed" type="checkbox">
+              <span>Да, игрище полностью завершено</span>
+            </label>
+          </div>
+          <div class="photo-field">
+            <label for="photo">Обложка или скриншот (необязательно)</label>
+            <input id="photo" type="file" accept="image/jpeg,image/png,image/webp,image/gif,image/avif,image/bmp">
+          </div>
+        </div>
+        <div class="preview" id="preview" hidden>
+          <button type="button" class="image-trigger" id="previewOpen" aria-label="Открыть изображение"><img id="previewImg" alt="Предпросмотр"></button>
+          <button type="button" id="removePhoto">Убрать изображение</button>
+        </div>
+        <div class="actions">
+          <button class="primary" type="submit" id="submit">+ Добавить в тир-лист</button>
+          <button type="button" id="cancel" hidden>Отмена</button>
+          <span class="hint">Изображения сохраняются в исходном разрешении. Оценка — с точностью до 0,1.</span>
+        </div>
+      </form>
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+    </section>
+
+    <div class="toolbar">
+      <h2><span class="section-index">II.</span> Тир-лист игрищ <span class="count" id="total"></span></h2>
+      <input id="search" type="search" placeholder="Поиск по названию" aria-label="Поиск по названию">
+    </div>
+
+    <section class="table" aria-label="Летопись пройденных игрищ">
+      <div class="head">
+        <span>Место</span>
+        <span>Обложка и название</span>
+        <span>Оценка</span>
+        <span>100%</span>
+        <span>Действия</span>
+      </div>
+      <div id="tiers"></div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-note">
+        <p class="hint">Данные сохраняются в этом браузере. Для переноса или резервной копии экспортируйте список.</p>
+        <p class="author-foot">Автор тир-листа: <strong>Andrey Era</strong></p>
+      </div>
+      <div class="actions">
+        <button id="export">↓ Экспорт списка</button>
+        <button id="import">↑ Импорт списка</button>
+        <button id="print">Печать</button>
+        <input id="importFile" type="file" accept=".json,application/json" hidden>
+      </div>
+    </footer>
+  </main>
+  <dialog id="imageViewer" aria-labelledby="viewerTitle">
+    <div class="viewer-bar">
+      <div class="viewer-info"><strong id="viewerTitle">Изображение</strong><small id="viewerSize">Загрузка…</small></div>
+      <button id="viewerFit" type="button" aria-pressed="true">По экрану</button>
+      <button id="viewerActual" type="button" aria-pressed="false">100%</button>
+      <button id="viewerSave" type="button">↓ Оригинал</button>
+      <button id="viewerClose" type="button" aria-label="Закрыть изображение" autofocus>✕ Закрыть</button>
+    </div>
+    <div class="viewer-stage" id="viewerStage"><img id="viewerImage" alt=""></div>
+    <div class="viewer-bottom">Просмотр изображения · 100% — исходный размер в пикселях · Esc — закрыть</div>
+  </dialog>
+
+  <script src="./cloud.js"></script>
+  <script>
+    'use strict';
+
+    const $ = id => document.getElementById(id);
+    const KEY = 'product-tier-list-ru-v1';
+
+    const tiers = [
+      {id:'S',label:'Легендарные развлечения',range:'9–10',min:9,color:'#e6c77e',bg:'linear-gradient(90deg, #55401c, #302318 72%)'},
+      {id:'A',label:'Сказочные потехи',range:'8–8,9',min:8,color:'#b8c99a',bg:'linear-gradient(90deg, #35432d, #29251b 72%)'},
+      {id:'B',label:'Чарующие игрища',range:'6–7,9',min:6,color:'#a9bdd0',bg:'linear-gradient(90deg, #31404b, #29251f 72%)'},
+      {id:'C',label:'Забавы на одну ночь',range:'4–5,9',min:4,color:'#d4aa7e',bg:'linear-gradient(90deg, #573b26, #30231a 72%)'},
+      {id:'D',label:'Чародейское кощунство',range:'0–3,9',min:0,color:'#dda09b',bg:'linear-gradient(90deg, #502a29, #31201b 72%)'}
+    ];
+
+    let products = [];
+    let editing = null;
+    let pendingImage = '';
+    let imageLoading = false;
+    let photoToken = 0;
+    let db = null, saving = false, ready = false;
+
+    function status(msg, error = false){
+      $('status').textContent = msg;
+      $('status').classList.toggle('error', error);
+    }
+
+    function validImage(x){
+      return typeof x === 'string' && (x === '' || /^data:image\/(?:jpeg|png|webp|gif|avif|bmp);base64,[A-Za-z0-9+/=]+$/.test(x));
+    }
+
+    function clean(data){
+      if(!Array.isArray(data)) throw Error('Некорректный формат списка.');
+      const seen = new Set();
+      return data.map(p => {
+        if(!p || typeof p.name !== 'string' || !p.name.trim() || p.name.length > 200 || typeof p.rating !== 'number' || !Number.isFinite(p.rating) || p.rating < 0 || p.rating > 10 || Math.abs(p.rating * 10 - Math.round(p.rating * 10)) > 1e-8 || !validImage(p.image ?? '') || (p.completed !== undefined && typeof p.completed !== 'boolean')){
+          throw Error('В списке есть некорректные данные.');
+        }
+        const id = typeof p.id === 'string' && p.id && !seen.has(p.id) ? p.id : uid();
+        seen.add(id);
+        return {id, name:p.name.trim(), rating:p.rating, completed:!!p.completed, image:p.image ?? ''};
+      });
+    }
+
+    function uid(){
+      return globalThis.crypto?.randomUUID?.() ?? (Date.now().toString(36) + Math.random().toString(36).slice(2));
+    }
+
+    function openDB(){
+      return new Promise((resolve,reject)=>{
+        const req=indexedDB.open('era-game-archive-v3',1);
+        req.onupgradeneeded=()=>req.result.createObjectStore('archive');
+        req.onsuccess=()=>resolve(req.result);
+        req.onerror=()=>reject(req.error);
+        req.onblocked=()=>reject(Error('Хранилище занято.'));
+      });
+    }
+    function dbRead(){
+      return new Promise((resolve,reject)=>{
+        const req=db.transaction('archive','readonly').objectStore('archive').get('games');
+        req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error);
+      });
+    }
+    function dbWrite(next){
+      return new Promise((resolve,reject)=>{
+        const tx=db.transaction('archive','readwrite');
+        tx.objectStore('archive').put(next,'games');
+        tx.oncomplete=()=>resolve();tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error);
+      });
+    }
+    function lockUI(){
+      $('submit').disabled=!ready||saving||imageLoading;
+      $('import').disabled=!ready||saving;
+      $('export').disabled=!ready||saving;
+      $('cancel').disabled=saving;
+      $('removePhoto').disabled=saving;
+      $('photo').disabled=!ready||saving;
+      $('name').disabled=!ready||saving;
+      $('rating').disabled=!ready||saving;
+      $('completed').disabled=!ready||saving;
+      document.querySelectorAll('.row-actions button').forEach(b=>b.disabled=!ready||saving);
+    }
+    async function init(){
+      lockUI();
+      try{db=await openDB();const data=await dbRead();
+        if(data!==undefined)products=clean(data);
+        else{
+          let raw=null;try{raw=localStorage.getItem(KEY)}catch(e){}
+          if(raw){products=clean(JSON.parse(raw));await dbWrite(products);}
+        }
+      }catch(e){
+        if(db)db.close();db=null;
+        try{const raw=localStorage.getItem(KEY);if(raw)products=clean(JSON.parse(raw));
+          status('Основное хранилище недоступно. В резервном хранилище объём ограничен.',true);
+        }catch(e){status('Не удалось прочитать данные. Импортируйте резервную копию.',true)}
+      }
+      ready=true;render();lockUI();
+    }
+    async function persist(next,notifyCloud=true){
+      if(!ready||saving)return false;
+      saving=true;lockUI();
+      try{
+        if(db)await dbWrite(next);else localStorage.setItem(KEY,JSON.stringify(next));
+        products=next;render();if(notifyCloud)Cloud.changed();return true;
+      }catch(e){status('Не удалось сохранить данные: хранилище заполнено или отключено. Изменения не применены. Экспортируйте список или освободите место.',true);return false;}
+      finally{saving=false;lockUI()}
+    }
+
+    function el(tag, cls, txt){
+      const e = document.createElement(tag);
+      if(cls) e.className = cls;
+      if(txt !== undefined) e.textContent = txt;
+      return e;
+    }
+
+    function render(){
+      const q = $('search').value.toLocaleLowerCase('ru').trim();
+      const sorted = products.slice().sort((a,b) => b.rating - a.rating || a.name.localeCompare(b.name, 'ru'));
+      $('total').textContent = `· ${products.length} шт.`;
+      const root = $('tiers');
+      root.replaceChildren();
+      let visible = 0;
+
+      for(const t of tiers){
+        const sec = el('section','tier');
+        sec.style.setProperty('--tier', t.color);
+        sec.style.setProperty('--tierbg', t.bg);
+
+        const head = el('div','tier-title');
+        head.append(el('span','letter',t.id), el('strong','',t.label), el('span','range',t.range + ' / 10'));
+
+        const members = sorted
+          .map((p,i) => ({p,i}))
+          .filter(({p}) => tiers.find(tier => p.rating >= tier.min).id === t.id && p.name.toLocaleLowerCase('ru').includes(q));
+
+        visible += members.length;
+        head.append(el('span','tier-count', members.length + ' шт.'));
+        sec.append(head);
+
+        if(!members.length){
+          sec.append(el('div','empty', q ? 'Нет совпадений' : 'Пока нет игрищ'));
+        }
+
+        for(const {p,i} of members){
+          const row = el('div','product');
+          row.append(el('span','rank','#' + (i + 1)));
+
+          const item = el('div','item');
+          if(p.image){
+            const img = el('img','thumb');
+            img.src = p.image;
+            img.alt = 'Обложка: ' + p.name;
+            img.loading='lazy';
+            const trigger=el('button','image-trigger');trigger.type='button';trigger.title='Открыть в полном разрешении';trigger.setAttribute('aria-label','Открыть изображение: '+p.name);
+            trigger.append(img);trigger.onclick=()=>openViewer(p.image,p.name);item.append(trigger);
+          }else{
+            const ph = el('span','thumb placeholder','⚔');
+            ph.setAttribute('aria-label','Без изображения');
+            item.append(ph);
+          }
+          item.append(el('span','name', p.name));
+
+          const score = el('span','score', p.rating.toLocaleString('ru-RU',{maximumFractionDigits:1}));
+          score.append(el('small','',' /10'));
+
+          const completion = el('span','completion ' + (p.completed ? 'yes' : 'no'), p.completed ? 'Да' : 'Нет');
+          completion.title = p.completed ? 'Игрище пройдено на 100%' : 'Игрище не пройдено на 100%';
+          completion.setAttribute('aria-label', completion.title);
+
+          const controls = el('div','row-actions');
+          const edit = el('button','','✎');
+          edit.title = 'Редактировать';
+          edit.setAttribute('aria-label','Редактировать ' + p.name);
+          edit.onclick = () => startEdit(p);
+
+          const del = el('button','delete','×');
+          del.title = 'Удалить';
+          del.setAttribute('aria-label','Удалить ' + p.name);
+          del.onclick = async () => {
+            if(confirm('Удалить «' + p.name + '»?') && await persist(products.filter(x => x.id !== p.id))){
+              if(editing === p.id) resetForm();
+              status('Игрище удалено.');
+            }
+          };
+
+          controls.append(edit, del);
+          row.append(item, score, completion, controls);
+          sec.append(row);
+        }
+
+        root.append(sec);
+      }
+
+      if(q) $('total').textContent = `· найдено ${visible} из ${products.length}`;
+      lockUI();
+    }
+
+    function showPreview(){
+      $('preview').hidden = !pendingImage;
+      if(pendingImage) $('previewImg').src = pendingImage;
+      else $('previewImg').removeAttribute('src');
+    }
+
+    function resetForm(){
+      photoToken++;
+      imageLoading = false;
+      editing = null;
+      pendingImage = '';
+      $('gameForm').reset();
+      $('formTitle').textContent = 'Добавить игрище';
+      $('submit').textContent = '+ Добавить в тир-лист';
+      $('submit').disabled = false;
+      $('cancel').hidden = true;
+      showPreview();
+    }
+
+    function startEdit(p){
+      resetForm();
+      editing = p.id;
+      pendingImage = p.image;
+      $('name').value = p.name;
+      $('rating').value = p.rating;
+      $('completed').checked = !!p.completed;
+      $('formTitle').textContent = 'Редактировать игрище';
+      $('submit').textContent = 'Сохранить изменения';
+      $('cancel').hidden = false;
+      showPreview();
+      $('editor').scrollIntoView({behavior:'smooth', block:'start'});
+      $('name').focus();
+      status('');
+    }
+
+    function readOriginal(file){
+      return new Promise((resolve,reject)=>{
+        if(!/^image\/(jpeg|png|webp|gif|avif|bmp)$/.test(file.type))return reject(Error('Выберите JPG, PNG, WebP, GIF, AVIF или BMP.'));
+        const reader=new FileReader();
+        reader.onerror=()=>reject(Error('Не удалось прочитать файл.'));
+        reader.onload=()=>{
+          const src=reader.result,img=new Image();
+          img.onload=()=>resolve(src);
+          img.onerror=()=>reject(Error('Не удалось открыть изображение.'));
+          img.src=src;
+        };
+        reader.readAsDataURL(file);
+      });
+    }
+    const viewer=$('imageViewer'), viewerImage=$('viewerImage'), stage=$('viewerStage');
+    let viewerSrc='',viewerName='',actual=false;
+    function setViewerMode(mode){
+      actual=mode;stage.classList.toggle('actual',mode);
+      $('viewerFit').setAttribute('aria-pressed',String(!mode));
+      $('viewerActual').setAttribute('aria-pressed',String(mode));
+      stage.scrollLeft=0;stage.scrollTop=0;
+    }
+    function openViewer(src,name){
+      if(!src)return;
+      viewerSrc=src;viewerName=name||'Изображение';
+      $('viewerTitle').textContent=viewerName;$('viewerSize').textContent='Загрузка…';
+      viewerImage.alt=viewerName;setViewerMode(false);
+      viewerImage.onload=()=>{$('viewerSize').textContent=`${viewerImage.naturalWidth} × ${viewerImage.naturalHeight} px`;};
+      viewerImage.onerror=()=>{$('viewerSize').textContent='Не удалось открыть изображение';};
+      viewerImage.src=src;
+      if(!viewer.open)viewer.showModal();
+    }
+    $('previewOpen').onclick=()=>openViewer(pendingImage,$('name').value.trim());
+    $('viewerFit').onclick=()=>setViewerMode(false);
+    $('viewerActual').onclick=()=>setViewerMode(true);
+    viewerImage.onclick=()=>setViewerMode(!actual);
+    $('viewerClose').onclick=()=>viewer.close();
+    viewer.addEventListener('close',()=>{viewerImage.removeAttribute('src');viewerSrc='';});
+    $('viewerSave').onclick=()=>{
+      if(!viewerSrc)return;
+      const ext=viewerSrc.match(/^data:image\/([a-z]+);/)?.[1]||'png';
+      const a=el('a');a.href=viewerSrc;a.download=viewerName.replace(/[\\/:*?"<>|]/g,'_')+'.'+(ext==='jpeg'?'jpg':ext);document.body.append(a);a.click();a.remove();
+    };
+
+    $('photo').addEventListener('change', async () => {
+      const f = $('photo').files[0];
+      if(!f) return;
+      const token = ++photoToken;
+      imageLoading = true;
+      $('submit').disabled = true;
+      try{
+        const image = await readOriginal(f);
+        if(token !== photoToken) return;
+        pendingImage = image;
+        showPreview();
+        status('Изображение готово. Исходное разрешение сохранено.');
+      }catch(e){
+        if(token === photoToken) status(e.message, true);
+      }finally{
+        if(token === photoToken){
+          imageLoading = false;
+          $('submit').disabled = false;
+          $('photo').value = '';
+        }
+      }
+    });
+
+    $('removePhoto').onclick = () => {
+      photoToken++;
+      imageLoading = false;
+      $('submit').disabled = false;
+      pendingImage = '';
+      $('photo').value = '';
+      showPreview();
+    };
+
+    $('cancel').onclick = () => { resetForm(); status(''); };
+
+    $('gameForm').onsubmit = async e => {
+      e.preventDefault();
+      if(imageLoading||saving||!ready) return;
+      const name = $('name').value.trim();
+      const rating = $('rating').valueAsNumber;
+      const completed = $('completed').checked;
+
+      if(!name || !Number.isFinite(rating) || rating < 0 || rating > 10 || Math.abs(rating * 10 - Math.round(rating * 10)) > 1e-8){
+        status('Укажите название и оценку от 0 до 10 с шагом 0,1.', true);
+        return;
+      }
+
+      const item = {id: editing ?? uid(), name, rating, completed, image: pendingImage};
+      const wasEditing = !!editing;
+      const next = wasEditing ? products.map(p => p.id === editing ? item : p) : [...products, item];
+
+      if(await persist(next)){
+        resetForm();
+        $('search').value = '';
+        render();
+        status(wasEditing ? 'Изменения сохранены.' : 'Игрище добавлено. Рейтинг обновлён.');
+        $('name').focus();
+      }
+    };
+
+    $('search').oninput = render;
+
+    $('export').onclick = () => {
+      const blob = new Blob([JSON.stringify({version:1, products}, null, 2)], {type:'application/json'});
+      const url = URL.createObjectURL(blob);
+      const a = el('a');
+      a.href = url;
+      a.download = 'igrishcha-tier-list-backup.json';
+      document.body.append(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    };
+
+    $('import').onclick = () => $('importFile').click();
+    $('importFile').onchange = async () => {
+      const file = $('importFile').files[0];
+      if(!file) return;
+      try{
+        const data = JSON.parse(await file.text());
+        const next = clean(Array.isArray(data) ? data : data.products);
+        if(confirm('Заменить текущий список импортированным (' + next.length + ' шт.)?') && await persist(next)){
+          resetForm();
+          $('search').value = '';
+          render();
+          status('Список импортирован.');
+        }
+      }catch(e){
+        status('Ошибка импорта: ' + e.message, true);
+      }finally{
+        $('importFile').value = '';
+      }
+    };
+
+    $('print').onclick = () => window.print();
+
+    init().then(()=>Cloud.init());
+  </script>
+</body>
+</html>
