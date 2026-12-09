@@ -51,6 +51,26 @@ button.tier-title[aria-expanded="false"] .tier-chevron{transform:rotate(-90deg)}
 @media(prefers-reduced-motion:reduce){.folio-margin *{animation:none!important}.folio-motion-control{display:none}}
 @media print{.folio-margin,.folio-motion-control{display:none!important}}
 
+
+/* IX.3: компактная облачная панель над титульной страницей */
+.cloud-mini{width:max-content;max-width:100%;margin:0 0 15px auto;padding:0;border:1px solid #92754a;background:linear-gradient(115deg,#38291f,#241b16);box-shadow:0 0 0 3px #18120e;position:relative;}
+.cloud-mini[open]{width:min(100%,720px)}
+.cloud-mini>.cloud-mini-summary{display:flex;align-items:center;gap:12px;list-style:none;padding:8px 13px;cursor:pointer;min-height:36px;font-size:13px;line-height:1.4;}
+.cloud-mini-summary::-webkit-details-marker{display:none}.cloud-mini-summary::marker{content:''}
+.cloud-mini-title{font-weight:bold;white-space:nowrap;color:var(--accent)}
+.cloud-mini-title>span{color:#bfa16b;margin-right:3px}
+.cloud-mini-summary .cloud-status{font-size:12px;min-width:0;padding-left:12px;border-left:1px solid #705638;max-width:420px;}
+.cloud-mini-arrow{margin-left:auto;color:var(--accent-2);flex:none;transition:transform .15s}
+.cloud-mini[open] .cloud-mini-arrow{transform:rotate(180deg)}
+.cloud-mini-summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.cloud-mini-summary:hover{background:#ffffff06}
+.cloud-mini-body{border-top:1px solid #806443;padding:15px 18px 18px;}
+.cloud-mini-body h2{font-size:21px}
+.cloud-mini .cloud-fields>div{min-width:0}
+@media(max-width:640px){.cloud-mini,.cloud-mini[open]{width:100%;margin-bottom:13px}.cloud-mini>.cloud-mini-summary{flex-wrap:wrap;gap:5px 8px;padding:8px 10px}.cloud-mini-title{flex:1;white-space:normal}.cloud-mini-summary .cloud-status{order:3;flex:0 0 100%;max-width:none;padding-left:0;border-left:0;font-size:12px}.cloud-mini-body{padding:12px}.cloud-mini-body h2{font-size:19px}}
+@media(prefers-reduced-motion:reduce){.cloud-mini-arrow{transition:none}}
+@media print{.cloud-mini{display:none!important}}
+
 </style>
 </head>
 <body>
@@ -66,6 +86,20 @@ button.tier-title[aria-expanded="false"] .tier-chevron{transform:rotate(-90deg)}
 </g><g class="rune-ring" stroke="currentColor" fill="none" stroke-width=".75" opacity=".55"><circle cx="90" cy="182" r="58"/><circle cx="90" cy="182" r="65" stroke-dasharray="1 7"/><path d="M90 118v9M90 237v9M26 182h9M145 182h9M45 137l6 6M129 221l6 6M45 227l6-6M129 143l6-6"/></g><g class="float-sword" stroke="currentColor" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><g transform="rotate(35 90 182)"><path d="M90 126 100 144 98 190 90 199 82 190 80 144Z" fill="#bfa16b" fill-opacity=".045"/><path d="M90 135v55M65 193q12 4 25 0 13 4 25 0l-4 9-14-2-14 0-14 2Z" fill="#3b2b1d"/><path d="M86 200v23h8v-23M86 206l8 3m-8 4 8 3m-8 3 8 3M85 223l-2 5 7 6 7-6-2-5Z"/><path d="M90 147l3 5-3 5-3-5Z"/></g></g><g fill="currentColor" stroke="none"><path class="spark" d="M35 143l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/><path class="spark second" d="M143 211l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/><path class="spark third" d="M115 113l1 3 3 1-3 1-1 3-1-3-3-1 3-1z"/></g></svg></div>
 
   <main>
+    <details class="cloud-panel cloud-mini" id="cloudMini">
+      <summary class="cloud-mini-summary">
+        <span class="cloud-mini-title"><span aria-hidden="true">✦</span> Связь между мирами</span>
+        <span class="cloud-status" id="cloudStatus" role="status" aria-live="polite">Загрузка локальной копии…</span>
+        <span class="cloud-mini-arrow" aria-hidden="true">▾</span>
+      </summary>
+      <div class="cloud-mini-body">
+        <h2>Облачная летопись</h2>
+      <div id="cloudAccount" hidden><p class="cloud-account">Хранитель: <span id="cloudEmailView"></span></p><div class="actions"><button id="cloudSync" type="button">↻ Синхронизировать</button><button id="cloudLogout" type="button">Выйти</button></div></div>
+      <div id="cloudConflict" class="cloud-conflict" hidden><p>Копии отличаются. Перед выбором рекомендуется экспортировать локальный список. Объединение записей автоматически не выполняется.</p><div class="actions"><button id="cloudUseLocal" type="button">Сохранить локальную в облако</button><button id="cloudUseRemote" type="button">Загрузить облачную</button></div></div>
+      <div id="cloudLogin" hidden><form id="cloudLoginForm"><div class="cloud-fields"><div><label for="cloudEmail">Email</label><input id="cloudEmail" type="email" autocomplete="username" required></div><div><label for="cloudPassword">Пароль</label><input id="cloudPassword" type="password" autocomplete="current-password" required></div></div><div class="actions"><button id="cloudLoginBtn" type="submit">Войти в летопись</button></div></form></div>
+      <details id="cloudSettings"><summary>Настройка подключения Supabase</summary><form id="cloudSettingsForm"><div class="cloud-fields"><div><label for="cloudUrl">Project URL</label><input id="cloudUrl" type="url" placeholder="https://xxxx.supabase.co" required></div><div><label for="cloudKey">Publishable / anon key</label><input id="cloudKey" type="text" placeholder="sb_publishable_…" autocomplete="off" required></div></div><div class="actions"><button id="cloudSettingsSave" type="submit">Сохранить подключение</button><span class="hint">Только публичный ключ. Никогда не вводите service_role или secret key.</span></div></form></details>
+      </div>
+    </details>
     <header>
       <div class="eyebrow"><span class="signal"></span> Личная летопись приключений <span class="signal"></span></div>
       <div class="title-row">
@@ -75,18 +109,11 @@ button.tier-title[aria-expanded="false"] .tier-chevron{transform:rotate(-90deg)}
         </div>
         <div class="author-tag"><span class="author-label">Хранитель летописи</span><strong>Andrey Era</strong></div>
       </div>
-    <div class="hud-strip"><span>❦ <b>Книга приключений</b></span><span class="hud-status">✦ Личная коллекция</span><span>Издание IX.2 · Поля летописи</span></div>
+    <div class="hud-strip"><span>❦ <b>Книга приключений</b></span><span class="hud-status">✦ Личная коллекция</span><span>Издание IX.3 · Поля летописи</span></div>
     </header>
 
 
-    <section class="panel cloud-panel" aria-label="Облачная летопись">
-      <div class="section-code">✦ Связь между мирами</div><h2>Облачная летопись</h2>
-      <p class="cloud-status" id="cloudStatus" role="status" aria-live="polite">Загрузка локальной копии…</p>
-      <div id="cloudAccount" hidden><p class="cloud-account">Хранитель: <span id="cloudEmailView"></span></p><div class="actions"><button id="cloudSync" type="button">↻ Синхронизировать</button><button id="cloudLogout" type="button">Выйти</button></div></div>
-      <div id="cloudConflict" class="cloud-conflict" hidden><p>Копии отличаются. Перед выбором рекомендуется экспортировать локальный список. Объединение записей автоматически не выполняется.</p><div class="actions"><button id="cloudUseLocal" type="button">Сохранить локальную в облако</button><button id="cloudUseRemote" type="button">Загрузить облачную</button></div></div>
-      <div id="cloudLogin" hidden><form id="cloudLoginForm"><div class="cloud-fields"><div><label for="cloudEmail">Email</label><input id="cloudEmail" type="email" autocomplete="username" required></div><div><label for="cloudPassword">Пароль</label><input id="cloudPassword" type="password" autocomplete="current-password" required></div></div><div class="actions"><button id="cloudLoginBtn" type="submit">Войти в летопись</button></div></form></div>
-      <details id="cloudSettings"><summary>Настройка подключения Supabase</summary><form id="cloudSettingsForm"><div class="cloud-fields"><div><label for="cloudUrl">Project URL</label><input id="cloudUrl" type="url" placeholder="https://xxxx.supabase.co" required></div><div><label for="cloudKey">Publishable / anon key</label><input id="cloudKey" type="text" placeholder="sb_publishable_…" autocomplete="off" required></div></div><div class="actions"><button id="cloudSettingsSave" type="submit">Сохранить подключение</button><span class="hint">Только публичный ключ. Никогда не вводите service_role или secret key.</span></div></form></details>
-    </section>
+
 
     <nav class="chapter-nav" aria-label="Разделы летописи"><button type="button" id="tabChronicle" aria-pressed="true">❦ Летопись пройденных игрищ <span id="tabChronicleCount"></span></button><button type="button" id="tabQuests" aria-pressed="false">⚔ Грядущие приключения <span id="tabQuestsCount"></span></button></nav>
     <section class="panel" id="editor">
@@ -1005,6 +1032,8 @@ const Cloud = (()=>{
     $('catalogFind').onclick=findCatalog;
     initCalc();
     writeFacts(null);
+    const cloudConflictPanel=$('cloudConflict');
+    new MutationObserver(()=>{if(!cloudConflictPanel.hidden)$('cloudMini').open=true;}).observe(cloudConflictPanel,{attributes:true,attributeFilter:['hidden']});
     init().then(()=>Cloud.init());
   </script>
 <script>
