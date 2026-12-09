@@ -165,5 +165,13 @@ const Cloud = (()=>{
     ui();if(config)connect();else note('Локальный режим. Настройте облако один раз на этом устройстве.');
     if('serviceWorker' in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('./sw.js').catch(()=>{});
   }
-  return {init:initCloud,changed};
+  async function catalog(body){
+    if(!client||!config||!account)throw Error('Для поиска войдите в облачную летопись.');
+    const {session}=checked(await client.auth.getSession());
+    if(!session||session.user.id!==account.id)throw Error('Войдите в летопись повторно.');
+    const r=await fetch(config.url+'/functions/v1/rawg-search',{method:'POST',headers:{apikey:config.key,Authorization:'Bearer '+session.access_token,'Content-Type':'application/json'},body:JSON.stringify(body),signal:AbortSignal.timeout(30000)});
+    if(!r.ok){let msg='Ошибка каталога ('+r.status+').';try{const data=await r.json();msg=data.error||data.message||msg;}catch{}throw Error(msg);}
+    return body.action==='image'?await r.blob():await r.json();
+  }
+  return {init:initCloud,changed,catalog};
 })();

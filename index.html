@@ -22,6 +22,7 @@
 .rating-scroll summary::-webkit-details-marker{display:none}.rating-scroll summary::after{content:'＋';margin-left:auto;color:var(--accent-2)}.rating-scroll[open] summary::after{content:'−'}.rating-scroll summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}.scroll-mark{font-size:24px;color:var(--accent-2);line-height:1}.scroll-subtitle{display:block;font:11px/1.5 system-ui,sans-serif;color:var(--muted);font-weight:normal;margin-top:3px}
 .rating-scroll-body{padding:0 16px 16px}.scroll-rule{height:1px;background:linear-gradient(90deg,transparent,#a18452,transparent);margin:0 0 13px}.criteria-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px;margin-top:12px}.criterion{padding:9px 10px 8px;border:1px solid #614b35;background:#211913;min-width:0}.criterion:last-child{grid-column:1/-1}.criterion-head{display:flex;align-items:center;gap:7px}.criterion-toggle{display:flex;align-items:center;gap:7px;margin:0;cursor:pointer;min-width:0;flex:1}.criterion-toggle input{width:16px;height:16px;flex:none;accent-color:#c3a26b;margin:0}.criterion-label{min-width:0;overflow-wrap:anywhere;font-size:14px}.criterion-weight{color:#c1a77b;font:11px system-ui,sans-serif;white-space:nowrap}.criterion-score{font:bold 20px Georgia,serif;color:#e6c78e;min-width:34px;text-align:right;font-variant-numeric:tabular-nums}.criterion input[type=range]{width:100%;margin:12px 0 4px;accent-color:#c5a36d;cursor:pointer;min-width:0}.criterion input[type=range]:disabled{cursor:default}.criterion.off{opacity:.64}.criterion-desc{font:11px/1.4 system-ui,sans-serif;color:var(--muted);margin:5px 0 0}.scroll-result{margin-top:15px;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px;padding:14px;border:1px solid #957749;background:radial-gradient(ellipse at top left,#44311e,#211813 80%)}.scroll-result-caption{font-size:10px;text-transform:uppercase;letter-spacing:.14em;color:#bda16e}.scroll-result-score{color:var(--accent);font-size:32px;line-height:1.15;font-variant-numeric:tabular-nums}.scroll-result-score small{font-size:13px;color:var(--muted)}.scroll-tier{display:flex;align-items:center;gap:8px;margin-top:8px;color:var(--calc-tier,var(--accent));font-weight:bold;font-size:14px}.scroll-tier-shield{display:grid;place-items:center;flex:none;background:var(--calc-tier,var(--accent));color:#251b11;width:26px;height:30px;padding-bottom:3px;clip-path:polygon(0 0,100% 0,100% 68%,50% 100%,0 68%)}.scroll-actions{display:flex;flex-direction:column;gap:7px;align-items:stretch}.scroll-actions button{white-space:normal}.scroll-applied{margin-top:9px;color:var(--success);font-size:13px;min-height:1em}.scroll-footnote{margin-top:9px}
 @media(max-width:640px){.rating-scroll summary{padding:11px 10px;font-size:16px}.rating-scroll-body{padding:0 10px 12px}.criteria-grid{grid-template-columns:1fr;gap:8px}.scroll-result{grid-template-columns:1fr;padding:11px}.scroll-actions{flex-direction:row;flex-wrap:wrap}.scroll-actions button{flex:1}.criterion-label{font-size:13px}}
+.catalog{margin:0 0 18px;padding:14px 16px;border:1px solid #806443;background:#211913}.catalog h3{margin:0 0 8px;font-size:19px;color:var(--accent);font-weight:normal}.catalog-search{display:flex;gap:8px}.catalog-search input{flex:1;min-width:0}.catalog-results{display:grid;gap:6px;margin-top:8px}.catalog-result{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:8px;min-height:64px}.catalog-result img,.catalog-placeholder{width:88px;height:53px;object-fit:cover;flex:none;border:1px solid #806443;background:#1a140f}.catalog-placeholder{display:grid;place-items:center}.catalog-result span{min-width:0;overflow-wrap:anywhere}.catalog-result small{display:block;color:var(--muted);font-weight:normal;margin-top:3px}.catalog a,.rawg-credit a{color:var(--accent);text-decoration:underline}.rawg-credit{margin-top:8px;font-size:12px;color:var(--muted)}@media(max-width:640px){.catalog{padding:10px}.catalog-result img,.catalog-placeholder{width:65px;height:44px}}@media print{.catalog{display:none!important}.rawg-credit,.rawg-credit a{color:#333!important}}
 </style>
 </head>
 <body>
@@ -35,7 +36,7 @@
         </div>
         <div class="author-tag"><span class="author-label">Хранитель летописи</span><strong>Andrey Era</strong></div>
       </div>
-    <div class="hud-strip"><span>❦ <b>Книга приключений</b></span><span class="hud-status">✦ Личная коллекция</span><span>Издание VI · Свиток оценки</span></div>
+    <div class="hud-strip"><span>❦ <b>Книга приключений</b></span><span class="hud-status">✦ Личная коллекция</span><span>Издание VII · Великий каталог</span></div>
     </header>
 
 
@@ -51,6 +52,14 @@
     <section class="panel" id="editor">
       <div class="section-code">Глава I · Новая запись</div><h2 id="formTitle">Добавить игрище</h2>
       <form id="gameForm">
+        <section class="catalog" aria-label="Великий каталог игрищ">
+          <h3>✧ Великий каталог игрищ</h3>
+          <label for="catalogQuery">Розыск игрища в RAWG</label>
+          <div class="catalog-search"><input id="catalogQuery" type="search" placeholder="Например, The Witcher" maxlength="120" autocomplete="off"><button id="catalogFind" type="button">Найти</button></div>
+          <p class="rawg-credit">Введите от трёх символов. Поиск доступен после входа в облако. Источник данных и изображений: <a href="https://rawg.io/" target="_blank" rel="noopener noreferrer">RAWG</a>.</p>
+          <p id="catalogStatus" class="status" role="status" aria-live="polite"></p>
+          <div id="catalogResults" class="catalog-results"></div>
+        </section>
         <div class="formgrid">
           <div>
             <label for="name">Название игрища</label>
@@ -122,6 +131,7 @@
       <div id="tiers"></div>
     </section>
 
+    <p class="rawg-credit">Данные и изображения из игрового каталога: <a href="https://rawg.io/" target="_blank" rel="noopener noreferrer">RAWG Video Games Database</a>.</p>
     <footer class="footer">
       <div class="footer-note">
         <p class="hint">Данные сохраняются в этом браузере. Для переноса или резервной копии экспортируйте список.</p>
@@ -408,6 +418,7 @@
     }
 
     function resetForm(){
+      clearCatalog();
       photoToken++;
       imageLoading = false;
       editing = null;
@@ -577,6 +588,44 @@
 
     $('print').onclick = () => window.print();
 
+    let catalogTimer=null,catalogSequence=0;
+    const catalogCache=new Map();
+    function catalogNote(msg,error=false){$('catalogStatus').textContent=msg;$('catalogStatus').classList.toggle('error',error);}
+    function clearCatalog(){clearTimeout(catalogTimer);catalogSequence++;$('catalogResults').replaceChildren();catalogNote('');}
+    function showCatalog(results){
+      const root=$('catalogResults');root.replaceChildren();
+      for(const game of results){
+        const b=el('button','catalog-result');b.type='button';
+        if(game.image){const img=el('img');img.src=game.image;img.alt='';img.loading='lazy';img.referrerPolicy='no-referrer';b.append(img);}else b.append(el('span','catalog-placeholder','⚔'));
+        const info=el('span');info.append(el('strong','',game.name),el('small','',[game.released?.slice(0,4),...(game.genres||[])].filter(Boolean).join(' · ')));b.append(info);
+        b.onclick=()=>chooseCatalog(game);root.append(b);
+      }
+      catalogNote(results.length?'Выберите нужное игрище.':'Ничего не найдено. Попробуйте другое название или добавьте вручную.');
+    }
+    async function findCatalog(){
+      clearTimeout(catalogTimer);const seq=++catalogSequence,q=$('catalogQuery').value.trim();
+      $('catalogResults').replaceChildren();if(q.length<3){catalogNote('Введите не менее трёх символов.');return;}
+      const cacheKey=q.toLowerCase();if(catalogCache.has(cacheKey)){showCatalog(catalogCache.get(cacheKey));return;}
+      catalogNote('Поиск в каталоге…');
+      try{const data=await Cloud.catalog({action:'search',query:q});if(seq!==catalogSequence)return;
+        const results=Array.isArray(data.results)?data.results:[];if(catalogCache.size>=30)catalogCache.delete(catalogCache.keys().next().value);catalogCache.set(cacheKey,results);showCatalog(results);
+      }catch(e){if(seq===catalogSequence)catalogNote(String(e.message||e),true);}
+    }
+    async function chooseCatalog(game){
+      if(!ready||saving)return;
+      if(products.some(p=>p.id!==editing&&p.name.trim().toLowerCase()===game.name.trim().toLowerCase())&&!confirm('Такое игрище уже есть в летописи. Продолжить?'))return;
+      if(pendingImage&&!confirm('Заменить текущее изображение данными каталога?'))return;
+      clearCatalog();$('catalogQuery').value='';$('name').value=game.name;
+      const token=++photoToken;imageLoading=!!game.image;pendingImage='';showPreview();lockUI();
+      if(!game.image){catalogNote('Название заполнено. Изображения в каталоге нет — можно прикрепить вручную.');return;}
+      catalogNote('Загрузка изображения…');
+      try{const blob=await Cloud.catalog({action:'image',url:game.image});const data=await readOriginal(blob);if(token!==photoToken)return;pendingImage=data;showPreview();catalogNote('Название и изображение загружены. Выставьте оценку и сохраните игрище.');}
+      catch(e){if(token===photoToken)catalogNote('Название заполнено. '+String(e.message||e)+' Можно прикрепить изображение вручную.',true);}
+      finally{if(token===photoToken){imageLoading=false;lockUI();}}
+    }
+    $('catalogQuery').addEventListener('input',()=>{clearCatalog();if($('catalogQuery').value.trim().length>=3)catalogTimer=setTimeout(findCatalog,700);});
+    $('catalogQuery').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();findCatalog();}});
+    $('catalogFind').onclick=findCatalog;
     initCalc();
     init().then(()=>Cloud.init());
   </script>
