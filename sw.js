@@ -1,11 +1,28 @@
-const CACHE='era-archive-shell-v3';
-const SHELL=['./','./index.html','./cloud.js'];
-self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting())));
-self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('era-archive-shell-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
+const CACHE='era-archive-shell-v4';
+const ROOT=new URL('./',self.location.href);
+const SHELL=['./','./index.html','./cloud-v7.js'];
+const PATHS=new Set(SHELL.map(p=>new URL(p,ROOT).pathname));
+self.addEventListener('install',event=>event.waitUntil((async()=>{
+  const c=await caches.open(CACHE);
+  await c.addAll(SHELL.map(p=>new Request(new URL(p,ROOT),{cache:'reload'})));
+  await self.skipWaiting();
+})()));
+self.addEventListener('activate',event=>event.waitUntil((async()=>{
+  await Promise.all((await caches.keys()).filter(k=>k.startsWith('era-archive-shell-')&&k!==CACHE).map(k=>caches.delete(k)));
+  await self.clients.claim();
+})()));
 self.addEventListener('fetch',event=>{
   const req=event.request,u=new URL(req.url);
-  if(req.method!=='GET'||u.origin!==self.location.origin)return;
-  const root=new URL('./',self.location.href);
-  if(![root.pathname,new URL('index.html',root).pathname,new URL('cloud.js',root).pathname].includes(u.pathname))return;
-  event.respondWith(fetch(req).then(response=>{if(response.ok){const clone=response.clone();event.waitUntil(caches.open(CACHE).then(c=>c.put(req,clone)));}return response;}).catch(async()=>await caches.match(req)||await caches.match(req,{ignoreSearch:true})||(req.mode==='navigate'?await caches.match(new URL('index.html',root).href):null)||Response.error()));
+  if(req.method!=='GET'||u.origin!==ROOT.origin||!PATHS.has(u.pathname))return;
+  event.respondWith((async()=>{
+    const c=await caches.open(CACHE);
+    try{
+      const response=await fetch(req,{cache:'reload'});
+      if(!response.ok)throw Error('HTTP '+response.status);
+      try{await c.put(req,response.clone());}catch{}
+      return response;
+    }catch{
+      return await c.match(req)||await c.match(req,{ignoreSearch:true})||(req.mode==='navigate'?await c.match(new URL('index.html',ROOT).href):null)||Response.error();
+    }
+  })());
 });
