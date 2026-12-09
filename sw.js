@@ -1,4 +1,4 @@
-const CACHE='era-archive-shell-v8-1';
+const CACHE='era-archive-shell-v9';
 const ROOT=new URL('./',self.location.href);
 const SHELL=['./','./index.html'];
 const PATHS=new Set(SHELL.map(p=>new URL(p,ROOT).pathname));

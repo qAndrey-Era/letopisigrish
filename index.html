@@ -28,7 +28,7 @@
 .chronicle{margin-top:16px;border:1px solid #806443;background:#211913}.chronicle summary{cursor:pointer;padding:12px 15px;font-size:17px;color:var(--accent);font-weight:bold}.chronicle-body{padding:0 15px 15px}.chronicle-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}.chronicle-grid input{width:100%}.chronicle-note{font-size:12px;color:var(--muted)}.name-wrap{min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:3px}.game-facts{font-size:12px;color:var(--muted);overflow-wrap:anywhere;line-height:1.4}.facts-toggle{font-size:11px;padding:3px 7px;box-shadow:none}.facts-open{grid-column:2/-1;padding:12px 14px;border:1px solid #6d573c;background:#211913;min-width:0;overflow-wrap:anywhere}.facts-open dl{margin:0;display:grid;grid-template-columns:minmax(100px,145px) 1fr;gap:5px 12px}.facts-open dt{color:var(--accent)}.facts-open dd{margin:0}.facts-open a{color:var(--accent)}.stat-panel{margin-bottom:26px}.stat-panel h2{margin-bottom:6px}.stat-kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:18px 0}.stat-kpi{padding:13px 10px;border:1px solid #806443;background:#211913;text-align:center}.stat-kpi strong{display:block;color:var(--accent);font-size:28px;font-weight:normal;line-height:1.2}.stat-kpi span{font-size:12px;color:var(--muted)}.stat-charts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.stat-chart{border-top:1px solid #806443;padding-top:12px;min-width:0}.stat-chart h3{margin:0 0 10px;color:var(--accent);font-size:17px;font-weight:normal}.stat-bar{display:grid;grid-template-columns:minmax(0,1fr) 42px;gap:4px 8px;align-items:center;margin-bottom:8px;font-size:13px}.stat-bar span:first-child{overflow-wrap:anywhere}.stat-bar span:nth-child(2){text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}.stat-track{grid-column:1/-1;background:#18120f;height:7px;border:1px solid #59462f}.stat-fill{height:100%;background:#c2a16b}.stat-foot{margin-top:14px}.stat-panel .hint{line-height:1.6}.stat-chart .hint{margin:6px 0}.chronicle-grid label{font-size:13px}
 @media(max-width:640px){.stat-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.stat-charts,.chronicle-grid{grid-template-columns:1fr}.facts-open{grid-column:1/-1}.facts-open dl{grid-template-columns:90px 1fr}.game-facts{font-size:11px}.facts-toggle{font-size:10px}.stat-kpi strong{font-size:24px}}
 @media print{.stat-panel{display:none!important}.facts-toggle{display:none}.game-facts,.facts-open dt{color:#444}.facts-open{background:white;color:#333;border-color:#aaa}}
-</style>
+.chapter-nav{display:flex;gap:8px;margin:27px 0 0;padding:7px;border:1px solid #92754a;background:#211913;box-shadow:0 0 0 3px #18120e}.chapter-nav button{flex:1;font-size:16px;padding:13px 10px}.chapter-nav button[aria-pressed="true"]{background:linear-gradient(#714334,#492b20);border-color:#d6b77c;color:#ffe9ba;box-shadow:inset 0 0 0 2px #442a20}.planned-mode .formgrid{grid-template-columns:1.2fr 1fr}.quest-list{display:grid;gap:10px;margin-top:15px}.quest-row{display:flex;align-items:center;gap:15px;padding:12px;border:1px solid #806443;background:linear-gradient(110deg,#3b2b20,#241b15)}.quest-info{flex:1;min-width:0}.quest-info .name{display:block;font-size:17px}.quest-info .game-facts{display:block}.quest-actions{display:flex;gap:7px;flex-wrap:wrap;justify-content:flex-end}.quest-empty{padding:18px;border:1px dashed #806443;text-align:center;color:var(--muted);font-style:italic}.quest-row .thumb{width:85px;height:65px}.quest-count{color:var(--muted);font-size:13px}.quest-heading{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.quest-heading h2{flex:1;margin:0}.quest-heading input{max-width:250px}.quest-info .facts-open{margin-top:8px}.chapter-nav button:disabled{opacity:.55}.quest-row .facts-open{padding:8px}.quest-row .facts-open dl{margin:0}.quest-row .facts-open dd{overflow-wrap:anywhere}@media(max-width:640px){.chapter-nav button{font-size:13px;padding:10px 6px}.planned-mode .formgrid{grid-template-columns:1fr}.quest-row{flex-wrap:wrap;gap:9px}.quest-row .thumb{width:65px;height:55px}.quest-actions{width:100%;justify-content:flex-start}.quest-heading input{max-width:100%}}@media print{#questView:not([hidden]){display:block!important;background:white;box-shadow:none;border-color:#aaa;padding:8px}#questView h2,#questView .hint{color:#333!important}.chapter-nav,.quest-actions,#questSearch{display:none!important}.quest-row{background:white;color:#333;border-color:#aaa;break-inside:avoid}.quest-row .name,.quest-row .game-facts,.quest-count{color:#333!important}}</style>
 </head>
 <body>
   <main>
@@ -41,7 +41,7 @@
         </div>
         <div class="author-tag"><span class="author-label">Хранитель летописи</span><strong>Andrey Era</strong></div>
       </div>
-    <div class="hud-strip"><span>❦ <b>Книга приключений</b></span><span class="hud-status">✦ Личная коллекция</span><span>Издание VIII.1 · Летописные своды</span></div>
+    <div class="hud-strip"><span>❦ <b>Книга приключений</b></span><span class="hud-status">✦ Личная коллекция</span><span>Издание IX · Грядущие приключения</span></div>
     </header>
 
 
@@ -54,8 +54,9 @@
       <details id="cloudSettings"><summary>Настройка подключения Supabase</summary><form id="cloudSettingsForm"><div class="cloud-fields"><div><label for="cloudUrl">Project URL</label><input id="cloudUrl" type="url" placeholder="https://xxxx.supabase.co" required></div><div><label for="cloudKey">Publishable / anon key</label><input id="cloudKey" type="text" placeholder="sb_publishable_…" autocomplete="off" required></div></div><div class="actions"><button id="cloudSettingsSave" type="submit">Сохранить подключение</button><span class="hint">Только публичный ключ. Никогда не вводите service_role или secret key.</span></div></form></details>
     </section>
 
+    <nav class="chapter-nav" aria-label="Разделы летописи"><button type="button" id="tabChronicle" aria-pressed="true">❦ Летопись пройденных игрищ <span id="tabChronicleCount"></span></button><button type="button" id="tabQuests" aria-pressed="false">⚔ Грядущие приключения <span id="tabQuestsCount"></span></button></nav>
     <section class="panel" id="editor">
-      <div class="section-code">Глава I · Новая запись</div><h2 id="formTitle">Добавить игрище</h2>
+      <div class="section-code" id="editorCode">Глава I · Новая запись</div><h2 id="formTitle">Добавить игрище</h2>
       <form id="gameForm">
         <section class="catalog" aria-label="Великий каталог игрищ">
           <h3>✧ Великий каталог игрищ</h3>
@@ -70,11 +71,11 @@
             <label for="name">Название игрища</label>
             <input id="name" type="text" placeholder="Например, The Witcher 3" maxlength="200" required>
           </div>
-          <div>
+          <div id="ratingField">
             <label for="rating">Оценка / 10</label>
             <input id="rating" type="number" placeholder="9,5" min="0" max="10" step="0.1" required>
           </div>
-          <div class="check-field">
+          <div class="check-field" id="completedField">
             <label for="completed">Пройдено на 100%</label>
             <label class="checkbox-card">
               <input id="completed" type="checkbox">
@@ -128,12 +129,13 @@
         <div class="actions">
           <button class="primary" type="submit" id="submit">+ Добавить в тир-лист</button>
           <button type="button" id="cancel" hidden>Отмена</button>
-          <span class="hint">Изображения сохраняются в исходном разрешении. Оценка — с точностью до 0,1.</span>
+          <span class="hint" id="editorHint">Изображения сохраняются в исходном разрешении. Оценка — с точностью до 0,1.</span>
         </div>
       </form>
       <p id="status" class="status" role="status" aria-live="polite"></p>
     </section>
 
+    <div id="chronicleView">
     <div class="toolbar">
       <h2><span class="section-index">II.</span> Тир-лист игрищ <span class="count" id="total"></span></h2>
       <input id="search" type="search" placeholder="Поиск по названию" aria-label="Поиск по названию">
@@ -158,6 +160,13 @@
       <div id="statCharts" class="stat-charts"></div>
       <p id="statCoverage" class="hint stat-foot"></p>
       <p class="hint">Жанры и платформы могут пересекаться: одно игрище учитывается в каждой указанной категории. Платформы отражают доступность игры, а не устройство, на котором она была пройдена.</p>
+    </section>
+    </div>
+    <section class="panel" id="questView" hidden>
+      <div class="section-code">✧ Глава грядущих странствий</div>
+      <div class="quest-heading"><h2>Список грядущих приключений <span class="quest-count" id="questCount"></span></h2><input id="questSearch" type="search" placeholder="Поиск по названию" aria-label="Поиск грядущих приключений"></div>
+      <p class="hint">Здесь хранятся игрища, которые предстоит пройти. Когда приключение завершится, выбери «Пройдено» и вынеси вердикт — запись переместится в тир-лист только после сохранения оценки.</p>
+      <div id="questList" class="quest-list"></div>
     </section>
     <p class="rawg-credit">Данные и изображения из игрового каталога: <a href="https://rawg.io/" target="_blank" rel="noopener noreferrer">RAWG Video Games Database</a>.</p>
     <footer class="footer">
@@ -255,7 +264,7 @@ const Cloud = (()=>{
     const originals=new Map(); const entries=[];
     for(const p of list){let image_hash='',mime='';
       if(p.image){mime=p.image.match(/^data:([^;]+);/)[1];image_hash=hashCache.get(p.image)||await digest(p.image);originals.set(image_hash,p.image);}
-      entries.push({id:p.id,name:p.name,rating:p.rating,completed:!!p.completed,image_hash,mime,...factsField(p.facts)});
+      entries.push({id:p.id,name:p.name,rating:p.rating,completed:!!p.completed,image_hash,mime,...factsField(p.facts),...planField(p)});
     }
     // Не держим ссылки на удалённые изображения.
     hashCache.clear();for(const [h,src] of originals)hashCache.set(src,h);
@@ -268,7 +277,7 @@ const Cloud = (()=>{
     if(!Number.isSafeInteger(row.revision)||row.revision<1||!Array.isArray(row.entries))throw Error('Некорректная версия в облаке.');
     const entries=row.entries.map(p=>{
       if(!p||typeof p.id!=='string'||!p.id||typeof p.completed!=='boolean'||typeof p.image_hash!=='string'||typeof p.mime!=='string'||(p.image_hash&&!/^[a-f0-9]{64}$/.test(p.image_hash))||(p.image_hash&&!/^image\/(jpeg|png|webp|gif|avif|bmp)$/.test(p.mime))||(!p.image_hash&&p.mime))throw Error('Некорректная запись в облаке.');
-      clean([{...p,image:''}]);return {id:p.id,name:p.name,rating:p.rating,completed:p.completed,image_hash:p.image_hash,mime:p.mime,...factsField(p.facts)};
+      clean([{...p,image:''}]);return {id:p.id,name:p.name,rating:p.rating,completed:p.completed,image_hash:p.image_hash,mime:p.mime,...factsField(p.facts),...planField(p)};
     }).sort((a,b)=>a.id<b.id?-1:a.id>b.id?1:0);
     if(new Set(entries.map(p=>p.id)).size!==entries.length)throw Error('Повторяющиеся записи в облаке.');
     return {rev:row.revision,entries,sig:await digest(JSON.stringify(entries))};
@@ -302,7 +311,7 @@ const Cloud = (()=>{
         if(await digest(src)!==p.image_hash)throw Error('Контрольная сумма изображения не совпадает. Локальные данные не заменены.');
         images.set(p.image_hash,src);
       }}
-      out.push({id:p.id,name:p.name,rating:p.rating,completed:p.completed,image:src,...factsField(p.facts)});
+      out.push({id:p.id,name:p.name,rating:p.rating,completed:p.completed,image:src,...factsField(p.facts),...planField(p)});
     }
     if(products!==snapshot||saving||editing!==null||draft()){note('Есть изменения в форме. Завершите редактирование; синхронизация повторится.','warn');return;}
     if(!await persist(clean(out),false))throw Error('Не удалось сохранить полученную копию в браузере.');
@@ -380,6 +389,8 @@ const Cloud = (()=>{
     ];
 
     let products = [];
+    let activeTab="chronicle";
+    let promoting=false;
     let factRawgId=null;
     let editing = null;
     let pendingImage = '';
@@ -471,16 +482,17 @@ const Cloud = (()=>{
     }
     function fromCatalog(g){return normalizeFacts({rawgId:g.id,year:Number(g.released?.slice(0,4))||null,genres:g.genres,developers:g.developers,platforms:g.platforms});}
     $('factClear').onclick=()=>writeFacts(null);
+    function planField(p){return p.planned===true?{planned:true}:{};}
     function clean(data){
       if(!Array.isArray(data)) throw Error('Некорректный формат списка.');
       const seen = new Set();
       return data.map(p => {
-        if(!p || typeof p.name !== 'string' || !p.name.trim() || p.name.length > 200 || typeof p.rating !== 'number' || !Number.isFinite(p.rating) || p.rating < 0 || p.rating > 10 || Math.abs(p.rating * 10 - Math.round(p.rating * 10)) > 1e-8 || !validImage(p.image ?? '') || (p.completed !== undefined && typeof p.completed !== 'boolean')){
+        if(!p || typeof p.name !== 'string' || !p.name.trim() || p.name.length > 200 || (p.planned!==undefined&&typeof p.planned!=='boolean') || (p.planned===true ? (p.rating!==null||p.completed===true) : (typeof p.rating !== 'number' || !Number.isFinite(p.rating) || p.rating < 0 || p.rating > 10 || Math.abs(p.rating * 10 - Math.round(p.rating * 10)) > 1e-8)) || !validImage(p.image ?? '') || (p.completed !== undefined && typeof p.completed !== 'boolean')){
           throw Error('В списке есть некорректные данные.');
         }
         const id = typeof p.id === 'string' && p.id && !seen.has(p.id) ? p.id : uid();
         seen.add(id);
-        return {id, name:p.name.trim(), rating:p.rating, completed:!!p.completed, image:p.image ?? '',...factsField(p.facts)};
+        return {id, name:p.name.trim(), rating:p.rating, completed:!!p.completed, image:p.image ?? '',...factsField(p.facts),...planField(p)};
       });
     }
 
@@ -518,13 +530,15 @@ const Cloud = (()=>{
       $('removePhoto').disabled=saving;
       $('photo').disabled=!ready||saving;
       $('name').disabled=!ready||saving;
-      $('rating').disabled=!ready||saving;
-      $('completed').disabled=!ready||saving;
+      $('rating').disabled=!ready||saving||activeTab==='quests';
+      $('rating').required=activeTab==='chronicle';
+      $('tabChronicle').disabled=saving||imageLoading; $('tabQuests').disabled=saving||imageLoading;
+      $('completed').disabled=!ready||saving||activeTab==='quests';
       for(const id of ['factYear','factGenres','factDevelopers','factPlatforms','factClear'])$(id).disabled=!ready||saving||imageLoading;
       $('photo').disabled=!ready||saving||imageLoading;
       $('removePhoto').disabled=saving||imageLoading;
       updateCalc();
-      document.querySelectorAll('.row-actions button').forEach(b=>b.disabled=!ready||saving);
+      document.querySelectorAll('.row-actions button,.quest-actions button').forEach(b=>b.disabled=!ready||saving||imageLoading);
     }
     async function init(){
       lockUI();
@@ -561,8 +575,9 @@ const Cloud = (()=>{
 
     function render(){
       const q = $('search').value.toLocaleLowerCase('ru').trim();
-      const sorted = products.slice().sort((a,b) => b.rating - a.rating || a.name.localeCompare(b.name, 'ru'));
-      $('total').textContent = `· ${products.length} шт.`;
+      const played=products.filter(p=>!p.planned);
+      const sorted = played.slice().sort((a,b) => b.rating - a.rating || a.name.localeCompare(b.name, 'ru'));
+      $('total').textContent = `· ${played.length} шт.`;
       const root = $('tiers');
       root.replaceChildren();
       let visible = 0;
@@ -648,18 +663,36 @@ const Cloud = (()=>{
         root.append(sec);
       }
 
-      if(q) $('total').textContent = `· найдено ${visible} из ${products.length}`;
+      if(q) $('total').textContent = `· найдено ${visible} из ${played.length}`;
       renderStats();
+      renderQuests();
       lockUI();
     }
 
+    function renderQuests(){
+      const list=products.filter(p=>p.planned).sort((a,b)=>a.name.localeCompare(b.name,'ru'));
+      $('tabChronicleCount').textContent='· '+(products.length-list.length);$('tabQuestsCount').textContent='· '+list.length;
+      const q=$('questSearch').value.trim().toLocaleLowerCase('ru');const shown=list.filter(p=>p.name.toLocaleLowerCase('ru').includes(q));
+      $('questCount').textContent=q?'· '+shown.length+' из '+list.length:'· '+list.length+' шт.';
+      const root=$('questList');root.replaceChildren();if(!shown.length)root.append(el('div','quest-empty',q?'Нет совпадений':'Грядут новые приключения. Добавь первое игрище из каталога или вручную.'));
+      for(const p of shown){
+        const row=el('article','quest-row');
+        if(p.image){const img=el('img','thumb');img.src=p.image;img.alt='Обложка: '+p.name;img.loading='lazy';const b=el('button','image-trigger');b.type='button';b.setAttribute('aria-label','Открыть изображение: '+p.name);b.append(img);b.onclick=()=>openViewer(p.image,p.name);row.append(b);}else row.append(el('span','thumb placeholder','⚔'));
+        const info=el('div','quest-info');info.append(el('strong','name',p.name));const f=normalizeFacts(p.facts);
+        if(f){info.append(el('span','game-facts',[f.year,...f.genres.slice(0,3)].filter(Boolean).join(' · ')));const details=el('details','facts-open');details.append(el('summary','','✧ Справка'));const dl=el('dl');for(const [k,v] of [['Год выпуска',f.year],['Жанры',f.genres.join(', ')],['Разработчики',f.developers.join(', ')],['Платформы',f.platforms.join(', ')]])dl.append(el('dt','',k),el('dd','',v?String(v):'Не указано'));details.append(dl);if(f.rawgId){const a=el('a','','Источник: RAWG');a.href='https://rawg.io/';a.target='_blank';a.rel='noopener noreferrer';details.append(a);}info.append(details);}
+        const controls=el('div','quest-actions');const button=(text,fn,cls='')=>{const b=el('button',cls,text);b.type='button';b.onclick=fn;controls.append(b);};
+        button('✓ Пройдено',()=>startEdit(p,true),'primary');button('Редактировать',()=>startEdit(p));button('Удалить',async()=>{if(confirm('Удалить «'+p.name+'» из списка приключений?')&&await persist(products.filter(x=>x.id!==p.id))){if(editing===p.id)resetForm();status('Приключение удалено.');}});
+        row.append(info,controls);root.append(row);
+      }
+    }
+    $('tabChronicle').onclick=()=>setTab('chronicle');$('tabQuests').onclick=()=>setTab('quests');$('questSearch').oninput=()=>{renderQuests();lockUI();};
     function summarizeStats(list){
       const total=list.length,complete=list.filter(p=>p.completed).length;
       const countBy=(key)=>{const counts=new Map();let unknown=0;for(const p of list){const f=normalizeFacts(p.facts);const vals=key==='decade'?(f?.year?[Math.floor(f.year/10)*10+'-е']:[]):(f?.[key]||[]);if(!vals.length){unknown++;continue;}for(const v of vals){const k=v.toLocaleLowerCase('ru'),entry=counts.get(k)||{label:v,n:0};entry.n++;counts.set(k,entry);}}return {rows:[...counts.values()].sort((a,b)=>b.n-a.n||a.label.localeCompare(b.label,'ru')),unknown};};
       return {total,complete,coverage:list.filter(p=>!!normalizeFacts(p.facts)).length,tiers:tiers.map(t=>({label:t.id,n:list.filter(p=>tiers.find(x=>p.rating>=x.min)?.id===t.id).length,color:t.color})),genres:countBy('genres'),platforms:countBy('platforms'),decades:countBy('decade'),developers:countBy('developers')};
     }
     function renderStats(){
-      const s=summarizeStats(products),kpis=$('statKpis'),charts=$('statCharts');kpis.replaceChildren();charts.replaceChildren();
+      const s=summarizeStats(products.filter(p=>!p.planned)),kpis=$('statKpis'),charts=$('statCharts');kpis.replaceChildren();charts.replaceChildren();
       const fmt=n=>n.toLocaleString('ru-RU',{minimumFractionDigits:1,maximumFractionDigits:1});
       for(const [v,k] of [[s.total,'Игрищ в летописи'],[s.complete,'Пройдено на 100%']]){const card=el('div','stat-kpi');card.append(el('strong','',String(v)),el('span','',k));kpis.append(card);}
       function chart(title,rows,unknown=null){const box=el('section','stat-chart');box.append(el('h3','',title));if(!rows.length)box.append(el('p','hint','Пока нет сведений.'));for(const r of rows.slice(0,10)){const row=el('div','stat-bar');row.append(el('span','',r.label),el('span','',String(r.n)));const track=el('div','stat-track'),fill=el('div','stat-fill');fill.style.width=(s.total?100*r.n/s.total:0)+'%';if(r.color)fill.style.background=r.color;track.append(fill);row.append(track);box.append(row);}if(rows.length>10)box.append(el('p','hint','Показано 10 наиболее частых категорий.'));if(unknown!==null)box.append(el('p','hint','Не указано: '+unknown+' из '+s.total));charts.append(box);}
@@ -677,28 +710,46 @@ const Cloud = (()=>{
       photoToken++;
       imageLoading = false;
       editing = null;
+      promoting=false;
       pendingImage = '';
       $('gameForm').reset();
       writeFacts(null);$('chronicleScroll').open=false;
       resetCalc();
       $('ratingScroll').open=false;
-      $('formTitle').textContent = 'Добавить игрище';
-      $('submit').textContent = '+ Добавить в тир-лист';
+      $('formTitle').textContent = activeTab==='quests'?'Запланировать приключение':'Добавить игрище';
+      $('submit').textContent = activeTab==='quests'?'+ В список приключений':'+ Добавить в тир-лист';
       $('submit').disabled = false;
       $('cancel').hidden = true;
-      showPreview();
+      showPreview();lockUI();
     }
 
-    function startEdit(p){
-      resetForm();
+    function setTab(tab,force=false){
+      if(tab===activeTab)return true;
+      if(saving||imageLoading)return false;
+      if(!force&&(editing!==null||$('name').value.trim()||$('rating').value||pendingImage||readFacts()||$('completed').checked||$('catalogQuery').value.trim())&&!confirm('Несохранённые данные формы будут сброшены. Перейти в другой раздел?'))return false;
+      activeTab=tab;
+      const quests=tab==='quests';
+      $('tabChronicle').setAttribute('aria-pressed',String(!quests));$('tabQuests').setAttribute('aria-pressed',String(quests));
+      $('chronicleView').hidden=quests;$('questView').hidden=!quests;
+      $('editor').classList.toggle('planned-mode',quests);
+      for(const id of ['ratingField','completedField','ratingScroll'])$(id).hidden=quests;
+      $('editorCode').textContent=quests?'Глава грядущих странствий · Новое приключение':'Глава I · Новая запись';
+      $('editorHint').textContent=quests?'Оценка не требуется. Изображение сохраняется в исходном разрешении.':'Изображения сохраняются в исходном разрешении. Оценка — с точностью до 0,1.';
+      resetForm();status('');return true;
+    }
+    function startEdit(p,move=false){
+      if(saving||imageLoading)return;
+      if((editing!==null||$('name').value.trim()||$('rating').value||pendingImage||readFacts()||$('completed').checked)&&!confirm('Заменить несохранённые данные формы?'))return;
+      if(!setTab(p.planned&&!move?'quests':'chronicle',true))return;
+      resetForm();promoting=move;
       editing = p.id;
       pendingImage = p.image;
       $('name').value = p.name;
-      $('rating').value = p.rating;
+      $('rating').value = p.rating??'';
       $('completed').checked = !!p.completed;
       writeFacts(p.facts);
-      $('formTitle').textContent = 'Редактировать игрище';
-      $('submit').textContent = 'Сохранить изменения';
+      $('formTitle').textContent = move?'Завершить приключение':p.planned?'Редактировать приключение':'Редактировать игрище';
+      $('submit').textContent = move?'Сохранить в летописи':'Сохранить изменения';
       $('cancel').hidden = false;
       showPreview();
       $('editor').scrollIntoView({behavior:'smooth', block:'start'});
@@ -789,15 +840,18 @@ const Cloud = (()=>{
       e.preventDefault();
       if(imageLoading||saving||!ready) return;
       const name = $('name').value.trim();
-      const rating = $('rating').valueAsNumber;
-      const completed = $('completed').checked;
+      const planned=activeTab==='quests';
+      const rating = planned?null:$('rating').valueAsNumber;
+      const completed = !planned&&$('completed').checked;
 
-      if(!name || !Number.isFinite(rating) || rating < 0 || rating > 10 || Math.abs(rating * 10 - Math.round(rating * 10)) > 1e-8){
-        status('Укажите название и оценку от 0 до 10 с шагом 0,1.', true);
+      if(!name || (!planned&&(!Number.isFinite(rating) || rating < 0 || rating > 10 || Math.abs(rating * 10 - Math.round(rating * 10)) > 1e-8))){
+        status(planned?'Укажите название игрища.':'Укажите название и оценку от 0 до 10 с шагом 0,1.', true);
         return;
       }
 
-      const item = {id: editing ?? uid(), name, rating, completed, image: pendingImage,...factsField(readFacts())};
+      if(products.some(p=>p.id!==editing&&(p.name.trim().toLocaleLowerCase('ru')===name.toLocaleLowerCase('ru')||(factRawgId&&p.facts?.rawgId===factRawgId)))&&!confirm('Игрище с таким названием или ID уже есть в одном из списков. Сохранить ещё одну запись?'))return;
+      const item = {id: editing ?? uid(), name, rating, completed, image: pendingImage,...factsField(readFacts()),...(planned?{planned:true}:{})};
+      const moved=promoting;
       const wasEditing = !!editing;
       const next = wasEditing ? products.map(p => p.id === editing ? item : p) : [...products, item];
 
@@ -805,7 +859,7 @@ const Cloud = (()=>{
         resetForm();
         $('search').value = '';
         render();
-        status(wasEditing ? 'Изменения сохранены.' : 'Игрище добавлено. Рейтинг обновлён.');
+        status(moved?'Приключение завершено и внесено в летопись.':wasEditing?'Изменения сохранены.':planned?'Приключение добавлено в список.':'Игрище добавлено. Рейтинг обновлён.');
         $('name').focus();
       }
     };
@@ -813,7 +867,7 @@ const Cloud = (()=>{
     $('search').oninput = render;
 
     $('export').onclick = () => {
-      const blob = new Blob([JSON.stringify({version:1, products}, null, 2)], {type:'application/json'});
+      const blob = new Blob([JSON.stringify({version:2, products}, null, 2)], {type:'application/json'});
       const url = URL.createObjectURL(blob);
       const a = el('a');
       a.href = url;
@@ -831,7 +885,7 @@ const Cloud = (()=>{
       try{
         const data = JSON.parse(await file.text());
         const next = clean(Array.isArray(data) ? data : data.products);
-        if(confirm('Заменить текущий список импортированным (' + next.length + ' шт.)?') && await persist(next)){
+        if(confirm('Заменить обе вкладки импортированным списком (' + next.length + ' записей)?') && await persist(next)){
           resetForm();
           $('search').value = '';
           render();
@@ -871,7 +925,7 @@ const Cloud = (()=>{
     }
     async function chooseCatalog(game){
       if(!ready||saving)return;
-      if(products.some(p=>p.id!==editing&&p.name.trim().toLowerCase()===game.name.trim().toLowerCase())&&!confirm('Такое игрище уже есть в летописи. Продолжить?'))return;
+      if(products.some(p=>p.id!==editing&&p.name.trim().toLowerCase()===game.name.trim().toLowerCase())&&!confirm('Такое игрище уже есть в одном из списков. Продолжить?'))return;
       if(imageLoading)return;
       const replaceImage=!!game.image&&(!pendingImage||confirm('Заменить текущее изображение данными каталога? Отмена сохранит имеющееся изображение, но заполнит справку.'));
       clearCatalog();$('catalogQuery').value='';$('name').value=game.name;
