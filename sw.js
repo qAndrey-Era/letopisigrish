@@ -1,6 +1,6 @@
-const CACHE='era-archive-shell-v4';
+const CACHE='era-archive-shell-v5';
 const ROOT=new URL('./',self.location.href);
-const SHELL=['./','./index.html','./cloud-v7.js'];
+const SHELL=['./','./index.html'];
 const PATHS=new Set(SHELL.map(p=>new URL(p,ROOT).pathname));
 self.addEventListener('install',event=>event.waitUntil((async()=>{
   const c=await caches.open(CACHE);
