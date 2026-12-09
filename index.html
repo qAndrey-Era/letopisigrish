@@ -28,7 +28,19 @@
 .chronicle{margin-top:16px;border:1px solid #806443;background:#211913}.chronicle summary{cursor:pointer;padding:12px 15px;font-size:17px;color:var(--accent);font-weight:bold}.chronicle-body{padding:0 15px 15px}.chronicle-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}.chronicle-grid input{width:100%}.chronicle-note{font-size:12px;color:var(--muted)}.name-wrap{min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:3px}.game-facts{font-size:12px;color:var(--muted);overflow-wrap:anywhere;line-height:1.4}.facts-toggle{font-size:11px;padding:3px 7px;box-shadow:none}.facts-open{grid-column:2/-1;padding:12px 14px;border:1px solid #6d573c;background:#211913;min-width:0;overflow-wrap:anywhere}.facts-open dl{margin:0;display:grid;grid-template-columns:minmax(100px,145px) 1fr;gap:5px 12px}.facts-open dt{color:var(--accent)}.facts-open dd{margin:0}.facts-open a{color:var(--accent)}.stat-panel{margin-bottom:26px}.stat-panel h2{margin-bottom:6px}.stat-kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:18px 0}.stat-kpi{padding:13px 10px;border:1px solid #806443;background:#211913;text-align:center}.stat-kpi strong{display:block;color:var(--accent);font-size:28px;font-weight:normal;line-height:1.2}.stat-kpi span{font-size:12px;color:var(--muted)}.stat-charts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.stat-chart{border-top:1px solid #806443;padding-top:12px;min-width:0}.stat-chart h3{margin:0 0 10px;color:var(--accent);font-size:17px;font-weight:normal}.stat-bar{display:grid;grid-template-columns:minmax(0,1fr) 42px;gap:4px 8px;align-items:center;margin-bottom:8px;font-size:13px}.stat-bar span:first-child{overflow-wrap:anywhere}.stat-bar span:nth-child(2){text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}.stat-track{grid-column:1/-1;background:#18120f;height:7px;border:1px solid #59462f}.stat-fill{height:100%;background:#c2a16b}.stat-foot{margin-top:14px}.stat-panel .hint{line-height:1.6}.stat-chart .hint{margin:6px 0}.chronicle-grid label{font-size:13px}
 @media(max-width:640px){.stat-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.stat-charts,.chronicle-grid{grid-template-columns:1fr}.facts-open{grid-column:1/-1}.facts-open dl{grid-template-columns:90px 1fr}.game-facts{font-size:11px}.facts-toggle{font-size:10px}.stat-kpi strong{font-size:24px}}
 @media print{.stat-panel{display:none!important}.facts-toggle{display:none}.game-facts,.facts-open dt{color:#444}.facts-open{background:white;color:#333;border-color:#aaa}}
-.chapter-nav{display:flex;gap:8px;margin:27px 0 0;padding:7px;border:1px solid #92754a;background:#211913;box-shadow:0 0 0 3px #18120e}.chapter-nav button{flex:1;font-size:16px;padding:13px 10px}.chapter-nav button[aria-pressed="true"]{background:linear-gradient(#714334,#492b20);border-color:#d6b77c;color:#ffe9ba;box-shadow:inset 0 0 0 2px #442a20}.planned-mode .formgrid{grid-template-columns:1.2fr 1fr}.quest-list{display:grid;gap:10px;margin-top:15px}.quest-row{display:flex;align-items:center;gap:15px;padding:12px;border:1px solid #806443;background:linear-gradient(110deg,#3b2b20,#241b15)}.quest-info{flex:1;min-width:0}.quest-info .name{display:block;font-size:17px}.quest-info .game-facts{display:block}.quest-actions{display:flex;gap:7px;flex-wrap:wrap;justify-content:flex-end}.quest-empty{padding:18px;border:1px dashed #806443;text-align:center;color:var(--muted);font-style:italic}.quest-row .thumb{width:85px;height:65px}.quest-count{color:var(--muted);font-size:13px}.quest-heading{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.quest-heading h2{flex:1;margin:0}.quest-heading input{max-width:250px}.quest-info .facts-open{margin-top:8px}.chapter-nav button:disabled{opacity:.55}.quest-row .facts-open{padding:8px}.quest-row .facts-open dl{margin:0}.quest-row .facts-open dd{overflow-wrap:anywhere}@media(max-width:640px){.chapter-nav button{font-size:13px;padding:10px 6px}.planned-mode .formgrid{grid-template-columns:1fr}.quest-row{flex-wrap:wrap;gap:9px}.quest-row .thumb{width:65px;height:55px}.quest-actions{width:100%;justify-content:flex-start}.quest-heading input{max-width:100%}}@media print{#questView:not([hidden]){display:block!important;background:white;box-shadow:none;border-color:#aaa;padding:8px}#questView h2,#questView .hint{color:#333!important}.chapter-nav,.quest-actions,#questSearch{display:none!important}.quest-row{background:white;color:#333;border-color:#aaa;break-inside:avoid}.quest-row .name,.quest-row .game-facts,.quest-count{color:#333!important}}</style>
+.chapter-nav{display:flex;gap:8px;margin:27px 0 0;padding:7px;border:1px solid #92754a;background:#211913;box-shadow:0 0 0 3px #18120e}.chapter-nav button{flex:1;font-size:16px;padding:13px 10px}.chapter-nav button[aria-pressed="true"]{background:linear-gradient(#714334,#492b20);border-color:#d6b77c;color:#ffe9ba;box-shadow:inset 0 0 0 2px #442a20}.planned-mode .formgrid{grid-template-columns:1.2fr 1fr}.quest-list{display:grid;gap:10px;margin-top:15px}.quest-row{display:flex;align-items:center;gap:15px;padding:12px;border:1px solid #806443;background:linear-gradient(110deg,#3b2b20,#241b15)}.quest-info{flex:1;min-width:0}.quest-info .name{display:block;font-size:17px}.quest-info .game-facts{display:block}.quest-actions{display:flex;gap:7px;flex-wrap:wrap;justify-content:flex-end}.quest-empty{padding:18px;border:1px dashed #806443;text-align:center;color:var(--muted);font-style:italic}.quest-row .thumb{width:85px;height:65px}.quest-count{color:var(--muted);font-size:13px}.quest-heading{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.quest-heading h2{flex:1;margin:0}.quest-heading input{max-width:250px}.quest-info .facts-open{margin-top:8px}.chapter-nav button:disabled{opacity:.55}.quest-row .facts-open{padding:8px}.quest-row .facts-open dl{margin:0}.quest-row .facts-open dd{overflow-wrap:anywhere}@media(max-width:640px){.chapter-nav button{font-size:13px;padding:10px 6px}.planned-mode .formgrid{grid-template-columns:1fr}.quest-row{flex-wrap:wrap;gap:9px}.quest-row .thumb{width:65px;height:55px}.quest-actions{width:100%;justify-content:flex-start}.quest-heading input{max-width:100%}}@media print{#questView:not([hidden]){display:block!important;background:white;box-shadow:none;border-color:#aaa;padding:8px}#questView h2,#questView .hint{color:#333!important}.chapter-nav,.quest-actions,#questSearch{display:none!important}.quest-row{background:white;color:#333;border-color:#aaa;break-inside:avoid}.quest-row .name,.quest-row .game-facts,.quest-count{color:#333!important}}
+/* IX.1 — foldable tiers; view preferences only, separate from archive data */
+.tier-controls{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.tier-controls .hint{flex:1;min-width:180px}
+button.tier-title{width:100%;text-align:left;border:0;border-left:3px solid var(--tier);border-bottom:1px solid #80694b;border-radius:0;box-shadow:none;background-color:#34251d;font-family:inherit;cursor:pointer;min-height:60px}
+button.tier-title:hover{background-image:var(--pattern),var(--tierbg);filter:brightness(1.13)}
+button.tier-title:focus-visible{outline-offset:-3px}
+.tier-chevron{flex:none;color:var(--tier);font:20px/1 Georgia,serif;width:18px;text-align:center}
+button.tier-title[aria-expanded="false"] .tier-chevron{transform:rotate(-90deg)}
+.tier-body{min-width:0}
+@media(max-width:640px){.tier-controls .hint{flex-basis:100%}.tier-controls button{flex:1;font-size:12px}.tier-chevron{width:15px;font-size:17px}.tier-title .tier-count{margin-left:auto}}
+@media print{.tier-controls,.tier-chevron{display:none!important}.tier-body[hidden]{display:block!important}button.tier-title{background:#eee!important;box-shadow:none;filter:none;border-bottom:1px solid #aaa;min-height:0}}
+</style>
 </head>
 <body>
   <main>
@@ -41,7 +53,7 @@
         </div>
         <div class="author-tag"><span class="author-label">Хранитель летописи</span><strong>Andrey Era</strong></div>
       </div>
-    <div class="hud-strip"><span>❦ <b>Книга приключений</b></span><span class="hud-status">✦ Личная коллекция</span><span>Издание IX · Грядущие приключения</span></div>
+    <div class="hud-strip"><span>❦ <b>Книга приключений</b></span><span class="hud-status">✦ Личная коллекция</span><span>Издание IX.1 · Грядущие приключения</span></div>
     </header>
 
 
@@ -141,6 +153,11 @@
       <input id="search" type="search" placeholder="Поиск по названию" aria-label="Поиск по названию">
     </div>
 
+    <div class="tier-controls" aria-label="Управление отображением тиров">
+      <span class="hint">Нажми на заголовок тира, чтобы свернуть или развернуть его.</span>
+      <button type="button" id="collapseTiers">Свернуть все</button>
+      <button type="button" id="expandTiers">Развернуть все</button>
+    </div>
     <section class="table" aria-label="Летопись пройденных игрищ">
       <div class="head">
         <span>Место</span>
@@ -159,7 +176,7 @@
       <div id="statKpis" class="stat-kpis"></div>
       <div id="statCharts" class="stat-charts"></div>
       <p id="statCoverage" class="hint stat-foot"></p>
-      <p class="hint">Жанры и платформы могут пересекаться: одно игрище учитывается в каждой указанной категории. Платформы отражают доступность игры, а не устройство, на котором она была пройдена.</p>
+      <p class="hint">Одно игрище может относиться к нескольким жанрам и учитываться в каждом из них.</p>
     </section>
     </div>
     <section class="panel" id="questView" hidden>
@@ -573,8 +590,24 @@ const Cloud = (()=>{
       return e;
     }
 
+    const tierViewKey='era-archive-collapsed-tiers-v1';
+    const tierIds=tiers.map(t=>t.id);
+    let collapsedTiers=new Set(), searchCollapsed=new Set(), lastTierQuery='';
+    try{const saved=JSON.parse(localStorage.getItem(tierViewKey)||'[]');if(Array.isArray(saved))collapsedTiers=new Set(saved.filter(id=>tierIds.includes(id)));}catch{}
+    function saveTierView(){try{localStorage.setItem(tierViewKey,JSON.stringify([...collapsedTiers]));}catch{}}
+    function activeCollapsed(){return lastTierQuery?searchCollapsed:collapsedTiers;}
+    function applyTierView(){
+      const collapsed=activeCollapsed();
+      for(const id of tierIds){const head=$('tier-toggle-'+id),body=$('tier-body-'+id);if(!head||!body)continue;const closed=collapsed.has(id);head.setAttribute('aria-expanded',String(!closed));body.hidden=closed;}
+      $('collapseTiers').disabled=tierIds.every(id=>collapsed.has(id));
+      $('expandTiers').disabled=tierIds.every(id=>!collapsed.has(id));
+    }
+    function setAllTiers(closed){const collapsed=activeCollapsed();collapsed.clear();if(closed)for(const id of tierIds)collapsed.add(id);if(!lastTierQuery)saveTierView();applyTierView();}
+    $('collapseTiers').onclick=()=>setAllTiers(true);
+    $('expandTiers').onclick=()=>setAllTiers(false);
     function render(){
       const q = $('search').value.toLocaleLowerCase('ru').trim();
+      if(q!==lastTierQuery){lastTierQuery=q;searchCollapsed.clear();}
       const played=products.filter(p=>!p.planned);
       const sorted = played.slice().sort((a,b) => b.rating - a.rating || a.name.localeCompare(b.name, 'ru'));
       $('total').textContent = `· ${played.length} шт.`;
@@ -587,7 +620,10 @@ const Cloud = (()=>{
         sec.style.setProperty('--tier', t.color);
         sec.style.setProperty('--tierbg', t.bg);
 
-        const head = el('div','tier-title');
+        const head = el('button','tier-title');
+        head.type='button';head.id='tier-toggle-'+t.id;head.setAttribute('aria-controls','tier-body-'+t.id);
+        const body=el('div','tier-body');body.id='tier-body-'+t.id;
+        head.onclick=()=>{const collapsed=activeCollapsed();if(collapsed.has(t.id))collapsed.delete(t.id);else collapsed.add(t.id);if(!lastTierQuery)saveTierView();applyTierView();};
         head.append(el('span','letter',t.id), el('strong','',t.label), el('span','range',t.range + ' / 10'));
 
         const members = sorted
@@ -596,10 +632,11 @@ const Cloud = (()=>{
 
         visible += members.length;
         head.append(el('span','tier-count', members.length + ' шт.'));
-        sec.append(head);
+        const arrow=el('span','tier-chevron','▾');arrow.setAttribute('aria-hidden','true');head.append(arrow);
+        sec.append(head,body);
 
         if(!members.length){
-          sec.append(el('div','empty', q ? 'Нет совпадений' : 'Пока нет игрищ'));
+          body.append(el('div','empty', q ? 'Нет совпадений' : 'Пока нет игрищ'));
         }
 
         for(const {p,i} of members){
@@ -657,12 +694,13 @@ const Cloud = (()=>{
 
           controls.append(edit, del);
           row.append(item, score, completion, controls, factsBox);
-          sec.append(row);
+          body.append(row);
         }
 
         root.append(sec);
       }
 
+      applyTierView();
       if(q) $('total').textContent = `· найдено ${visible} из ${played.length}`;
       renderStats();
       renderQuests();
@@ -689,14 +727,14 @@ const Cloud = (()=>{
     function summarizeStats(list){
       const total=list.length,complete=list.filter(p=>p.completed).length;
       const countBy=(key)=>{const counts=new Map();let unknown=0;for(const p of list){const f=normalizeFacts(p.facts);const vals=key==='decade'?(f?.year?[Math.floor(f.year/10)*10+'-е']:[]):(f?.[key]||[]);if(!vals.length){unknown++;continue;}for(const v of vals){const k=v.toLocaleLowerCase('ru'),entry=counts.get(k)||{label:v,n:0};entry.n++;counts.set(k,entry);}}return {rows:[...counts.values()].sort((a,b)=>b.n-a.n||a.label.localeCompare(b.label,'ru')),unknown};};
-      return {total,complete,coverage:list.filter(p=>!!normalizeFacts(p.facts)).length,tiers:tiers.map(t=>({label:t.id,n:list.filter(p=>tiers.find(x=>p.rating>=x.min)?.id===t.id).length,color:t.color})),genres:countBy('genres'),platforms:countBy('platforms'),decades:countBy('decade'),developers:countBy('developers')};
+      return {total,complete,coverage:list.filter(p=>!!normalizeFacts(p.facts)).length,tiers:tiers.map(t=>({label:t.id,n:list.filter(p=>tiers.find(x=>p.rating>=x.min)?.id===t.id).length,color:t.color})),genres:countBy('genres'),decades:countBy('decade'),developers:countBy('developers')};
     }
     function renderStats(){
       const s=summarizeStats(products.filter(p=>!p.planned)),kpis=$('statKpis'),charts=$('statCharts');kpis.replaceChildren();charts.replaceChildren();
       const fmt=n=>n.toLocaleString('ru-RU',{minimumFractionDigits:1,maximumFractionDigits:1});
       for(const [v,k] of [[s.total,'Игрищ в летописи'],[s.complete,'Пройдено на 100%']]){const card=el('div','stat-kpi');card.append(el('strong','',String(v)),el('span','',k));kpis.append(card);}
       function chart(title,rows,unknown=null){const box=el('section','stat-chart');box.append(el('h3','',title));if(!rows.length)box.append(el('p','hint','Пока нет сведений.'));for(const r of rows.slice(0,10)){const row=el('div','stat-bar');row.append(el('span','',r.label),el('span','',String(r.n)));const track=el('div','stat-track'),fill=el('div','stat-fill');fill.style.width=(s.total?100*r.n/s.total:0)+'%';if(r.color)fill.style.background=r.color;track.append(fill);row.append(track);box.append(row);}if(rows.length>10)box.append(el('p','hint','Показано 10 наиболее частых категорий.'));if(unknown!==null)box.append(el('p','hint','Не указано: '+unknown+' из '+s.total));charts.append(box);}
-      chart('Распределение по тирам',s.tiers);chart('Любимые жанры · по количеству игр',s.genres.rows,s.genres.unknown);chart('Платформы выпуска',s.platforms.rows,s.platforms.unknown);chart('Десятилетия выпуска',[...s.decades.rows].sort((a,b)=>parseInt(a.label)-parseInt(b.label)),s.decades.unknown);chart('Разработчики · по количеству игр',s.developers.rows,s.developers.unknown);
+      chart('Распределение по тирам',s.tiers);chart('Любимые жанры · по количеству игр',s.genres.rows,s.genres.unknown);chart('Десятилетия выпуска',[...s.decades.rows].sort((a,b)=>parseInt(a.label)-parseInt(b.label)),s.decades.unknown);chart('Разработчики · по количеству игр',s.developers.rows,s.developers.unknown);
       $('statCoverage').textContent='Справка заполнена: '+s.coverage+' из '+s.total+'. Полное прохождение: '+(s.total?fmt(s.complete/s.total*100)+'%':'—')+'.';
     }
     function showPreview(){
